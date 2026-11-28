@@ -1,0 +1,400 @@
+{"id": "simpleqa_912", "dataset": "SimpleQA", "type": "qa", "answer": ["University of Bonn."], "pred": "Munich."}
+{"id": "simpleqa_204", "dataset": "SimpleQA", "type": "qa", "answer": ["Infinite Crisis #1"], "pred": "Crashing into Earth."}
+{"id": "simpleqa_2253", "dataset": "SimpleQA", "type": "qa", "answer": ["Ganderbal"], "pred": "Pahalgam"}
+{"id": "simpleqa_2006", "dataset": "SimpleQA", "type": "qa", "answer": ["Hassan Emilio Kabande Laija"], "pred": "Eduardo Hernández García"}
+{"id": "simpleqa_1828", "dataset": "SimpleQA", "type": "qa", "answer": ["10.1515/cllt-2021-0018"], "pred": "10.1162/COLI.2007.13.2.147"}
+{"id": "simpleqa_1143", "dataset": "SimpleQA", "type": "qa", "answer": ["October 9, 1952"], "pred": "October 31, 1952"}
+{"id": "simpleqa_839", "dataset": "SimpleQA", "type": "qa", "answer": ["5th September, 2011"], "pred": "February 2001"}
+{"id": "simpleqa_712", "dataset": "SimpleQA", "type": "qa", "answer": ["Stormy Knight"], "pred": "Sandra Knight"}
+{"id": "simpleqa_3456", "dataset": "SimpleQA", "type": "qa", "answer": ["4,979"], "pred": "1,144"}
+{"id": "simpleqa_260", "dataset": "SimpleQA", "type": "qa", "answer": ["February 24, 2022"], "pred": "September 14, 2021"}
+{"id": "simpleqa_244", "dataset": "SimpleQA", "type": "qa", "answer": ["Pamela Milton's uncle"], "pred": "Pike's"}
+{"id": "simpleqa_767", "dataset": "SimpleQA", "type": "qa", "answer": ["2012"], "pred": "2004"}
+{"id": "simpleqa_1791", "dataset": "SimpleQA", "type": "qa", "answer": ["1960"], "pred": "1956"}
+{"id": "simpleqa_1905", "dataset": "SimpleQA", "type": "qa", "answer": ["2002"], "pred": "2011"}
+{"id": "simpleqa_4139", "dataset": "SimpleQA", "type": "qa", "answer": ["Damage increased and instant cast spell."], "pred": "Increased damage."}
+{"id": "simpleqa_217", "dataset": "SimpleQA", "type": "qa", "answer": ["Assistant"], "pred": "Apprentice compositor."}
+{"id": "simpleqa_1628", "dataset": "SimpleQA", "type": "qa", "answer": ["Desktop 1.4.1"], "pred": "Corruption"}
+{"id": "simpleqa_3436", "dataset": "SimpleQA", "type": "qa", "answer": ["Sarvepalli Radhakrishnan"], "pred": "Jayalalitha"}
+{"id": "simpleqa_1805", "dataset": "SimpleQA", "type": "qa", "answer": ["Dušan Lajović"], "pred": "Novak Djokovic"}
+{"id": "simpleqa_3679", "dataset": "SimpleQA", "type": "qa", "answer": ["1968"], "pred": "1965"}
+{"id": "simpleqa_2278", "dataset": "SimpleQA", "type": "qa", "answer": ["Billy Graham "], "pred": "Billy Graham"}
+{"id": "simpleqa_53", "dataset": "SimpleQA", "type": "qa", "answer": ["36."], "pred": "1,200 units."}
+{"id": "simpleqa_1307", "dataset": "SimpleQA", "type": "qa", "answer": ["Prof. Dr. Tunçalp ÖZGEN"], "pred": "Prof. Dr. Ahmet Cevik Uzman."}
+{"id": "simpleqa_3462", "dataset": "SimpleQA", "type": "qa", "answer": ["April 28, 1969"], "pred": "September 1, 2009"}
+{"id": "simpleqa_2787", "dataset": "SimpleQA", "type": "qa", "answer": ["Small Cowper Madonna"], "pred": "\"Sistine Madonna\""}
+{"id": "simpleqa_2276", "dataset": "SimpleQA", "type": "qa", "answer": ["3 metres"], "pred": "Up to 10 meters."}
+{"id": "simpleqa_1273", "dataset": "SimpleQA", "type": "qa", "answer": ["1807"], "pred": "1824"}
+{"id": "simpleqa_1763", "dataset": "SimpleQA", "type": "qa", "answer": ["Fun Boy Three"], "pred": "The Beatles"}
+{"id": "simpleqa_2757", "dataset": "SimpleQA", "type": "qa", "answer": ["University of Gdańsk"], "pred": "University of Warsaw"}
+{"id": "simpleqa_837", "dataset": "SimpleQA", "type": "qa", "answer": ["Revue d'Entomologie "], "pred": "Comptes Rendus."}
+{"id": "simpleqa_759", "dataset": "SimpleQA", "type": "qa", "answer": ["1944"], "pred": "1944"}
+{"id": "simpleqa_3112", "dataset": "SimpleQA", "type": "qa", "answer": ["Gliese 367 b"], "pred": "LHS 1140b"}
+{"id": "simpleqa_792", "dataset": "SimpleQA", "type": "qa", "answer": ["43"], "pred": "59 days"}
+{"id": "simpleqa_2940", "dataset": "SimpleQA", "type": "qa", "answer": ["23 October 2005"], "pred": "October 15, 1923"}
+{"id": "simpleqa_2817", "dataset": "SimpleQA", "type": "qa", "answer": ["Pikaia Lodge"], "pred": "The Gili Lankanfushi."}
+{"id": "simpleqa_2166", "dataset": "SimpleQA", "type": "qa", "answer": ["\"The Anatomy of the Tongue in Cheek\""], "pred": "\"Relient K\""}
+{"id": "simpleqa_355", "dataset": "SimpleQA", "type": "qa", "answer": ["8 Nov 2004"], "pred": "November 9, 2004"}
+{"id": "simpleqa_3763", "dataset": "SimpleQA", "type": "qa", "answer": ["The Day After"], "pred": "\"The Sick Child\""}
+{"id": "simpleqa_1022", "dataset": "SimpleQA", "type": "qa", "answer": ["The San Martín Palace was designed by the architect Alejandro Christophersen."], "pred": "Juan Gutiérrez de Alba"}
+{"id": "simpleqa_3100", "dataset": "SimpleQA", "type": "qa", "answer": ["1977"], "pred": "1984"}
+{"id": "simpleqa_645", "dataset": "SimpleQA", "type": "qa", "answer": ["two sons and three daughters."], "pred": "Three sons, two daughters."}
+{"id": "simpleqa_2401", "dataset": "SimpleQA", "type": "qa", "answer": ["James Albery's Pink Dominoes"], "pred": "\"The Squaw Man\""}
+{"id": "simpleqa_2962", "dataset": "SimpleQA", "type": "qa", "answer": ["1948"], "pred": "1942"}
+{"id": "simpleqa_1575", "dataset": "SimpleQA", "type": "qa", "answer": ["52nd minute"], "pred": "I apologize, but I couldn't find any information on a Robert Pier receiving a yellow card in a La Liga match between Levante and Real Sociedad on May 6, 2022."}
+{"id": "simpleqa_569", "dataset": "SimpleQA", "type": "qa", "answer": ["November 2021"], "pred": "November 2004"}
+{"id": "simpleqa_375", "dataset": "SimpleQA", "type": "qa", "answer": ["2021."], "pred": "2007"}
+{"id": "simpleqa_1866", "dataset": "SimpleQA", "type": "qa", "answer": ["June 18, 2022"], "pred": "June 17, 2005"}
+{"id": "simpleqa_2370", "dataset": "SimpleQA", "type": "qa", "answer": ["Peter \"Petey\" Kilmer"], "pred": "Hae Sung Noh"}
+{"id": "simpleqa_653", "dataset": "SimpleQA", "type": "qa", "answer": ["2018"], "pred": "Not excommunicated."}
+{"id": "simpleqa_1907", "dataset": "SimpleQA", "type": "qa", "answer": ["2"], "pred": "None"}
+{"id": "simpleqa_827", "dataset": "SimpleQA", "type": "qa", "answer": ["Riverside, California"], "pred": "New York City"}
+{"id": "simpleqa_3113", "dataset": "SimpleQA", "type": "qa", "answer": ["Anna Bruun Tordenskjold"], "pred": "Anna Wienecke"}
+{"id": "simpleqa_2277", "dataset": "SimpleQA", "type": "qa", "answer": ["Two"], "pred": "12"}
+{"id": "simpleqa_3714", "dataset": "SimpleQA", "type": "qa", "answer": ["7"], "pred": "None."}
+{"id": "simpleqa_2988", "dataset": "SimpleQA", "type": "qa", "answer": ["1898"], "pred": "1986"}
+{"id": "simpleqa_1332", "dataset": "SimpleQA", "type": "qa", "answer": ["$20 million"], "pred": "$100 million"}
+{"id": "simpleqa_3032", "dataset": "SimpleQA", "type": "qa", "answer": ["North Red Deer."], "pred": "Lacombe."}
+{"id": "simpleqa_2910", "dataset": "SimpleQA", "type": "qa", "answer": ["$321,500"], "pred": "$100,000"}
+{"id": "simpleqa_1716", "dataset": "SimpleQA", "type": "qa", "answer": ["14,403 ft"], "pred": "13,500"}
+{"id": "simpleqa_2187", "dataset": "SimpleQA", "type": "qa", "answer": ["Kathmandu College of Management."], "pred": "Trinity College, Cambridge."}
+{"id": "simpleqa_584", "dataset": "SimpleQA", "type": "qa", "answer": ["July 9, 2016"], "pred": "September 14, 2000"}
+{"id": "simpleqa_1401", "dataset": "SimpleQA", "type": "qa", "answer": ["1988"], "pred": "1985"}
+{"id": "simpleqa_2005", "dataset": "SimpleQA", "type": "qa", "answer": ["1986"], "pred": "2002"}
+{"id": "simpleqa_1338", "dataset": "SimpleQA", "type": "qa", "answer": ["2014"], "pred": "1978, 1990"}
+{"id": "simpleqa_3786", "dataset": "SimpleQA", "type": "qa", "answer": ["1972"], "pred": "1964"}
+{"id": "simpleqa_3108", "dataset": "SimpleQA", "type": "qa", "answer": ["Barraud & Jerrard"], "pred": "Adams & Bishop"}
+{"id": "simpleqa_2211", "dataset": "SimpleQA", "type": "qa", "answer": ["The angel Uriel."], "pred": "John the Baptist"}
+{"id": "simpleqa_1799", "dataset": "SimpleQA", "type": "qa", "answer": ["March 1, 1997"], "pred": "Not released."}
+{"id": "simpleqa_2656", "dataset": "SimpleQA", "type": "qa", "answer": ["October"], "pred": "January"}
+{"id": "simpleqa_458", "dataset": "SimpleQA", "type": "qa", "answer": ["Jacob Pieter Den Hartog"], "pred": "Richard Bellman"}
+{"id": "simpleqa_1876", "dataset": "SimpleQA", "type": "qa", "answer": ["1852"], "pred": "1889"}
+{"id": "simpleqa_262", "dataset": "SimpleQA", "type": "qa", "answer": ["775"], "pred": "According to the 2020 United States Census, the population of Wheatland, Iowa is 143."}
+{"id": "simpleqa_2584", "dataset": "SimpleQA", "type": "qa", "answer": ["It was Loie Fuller who invited Isadora Duncan to tour with her."], "pred": "The Red Cross."}
+{"id": "simpleqa_3286", "dataset": "SimpleQA", "type": "qa", "answer": ["1870"], "pred": "1923"}
+{"id": "simpleqa_2193", "dataset": "SimpleQA", "type": "qa", "answer": ["Karl Kazimirovich Kostsyushko-Valyuzhinich"], "pred": "Alexander II"}
+{"id": "simpleqa_542", "dataset": "SimpleQA", "type": "qa", "answer": ["Quando spiega l'insegn'al sommo padre"], "pred": "\"O dolce mio ben\""}
+{"id": "simpleqa_1728", "dataset": "SimpleQA", "type": "qa", "answer": ["1963"], "pred": "1959"}
+{"id": "simpleqa_2577", "dataset": "SimpleQA", "type": "qa", "answer": ["Sarman Munja Jadeja"], "pred": "Vaghjibhai Jadeja"}
+{"id": "simpleqa_1741", "dataset": "SimpleQA", "type": "qa", "answer": ["203"], "pred": "144"}
+{"id": "simpleqa_4089", "dataset": "SimpleQA", "type": "qa", "answer": ["Sir Godfrey Kneller"], "pred": "Lucian Freud."}
+{"id": "simpleqa_3241", "dataset": "SimpleQA", "type": "qa", "answer": ["The Republic of Colombia "], "pred": "Colombia"}
+{"id": "simpleqa_3758", "dataset": "SimpleQA", "type": "qa", "answer": ["Arthur Cayley"], "pred": "James Joseph Sylvester"}
+{"id": "simpleqa_1170", "dataset": "SimpleQA", "type": "qa", "answer": ["Emmett"], "pred": "Dr. Jennifer Love."}
+{"id": "simpleqa_2169", "dataset": "SimpleQA", "type": "qa", "answer": ["Cecil J Nesbitt"], "pred": "Masao Sugawara"}
+{"id": "simpleqa_2020", "dataset": "SimpleQA", "type": "qa", "answer": ["29 January 1983"], "pred": "August 10, 1999"}
+{"id": "simpleqa_2152", "dataset": "SimpleQA", "type": "qa", "answer": ["1959"], "pred": "1988"}
+{"id": "simpleqa_3509", "dataset": "SimpleQA", "type": "qa", "answer": ["28 of March of 2009"], "pred": "June 25, 2008"}
+{"id": "simpleqa_3271", "dataset": "SimpleQA", "type": "qa", "answer": ["In the shipbuilding industry."], "pred": "Railroad industry."}
+{"id": "simpleqa_2965", "dataset": "SimpleQA", "type": "qa", "answer": ["Ahmadi C. J., Kuldip Singh, B. P. Jeevan Reddy, N. P. Singh, and S. Saghir Ahmad."], "pred": "Kuriyan, Nazeer, S.K. Kaul, Hemant Gupta, and R.F. Nariman."}
+{"id": "simpleqa_1796", "dataset": "SimpleQA", "type": "qa", "answer": ["Catlyn's Clothier"], "pred": "I'm not aware of any information about Fresh Cut Grass or their blue leather duster in Critical Role's Campaign 3."}
+{"id": "simpleqa_1133", "dataset": "SimpleQA", "type": "qa", "answer": ["14."], "pred": "15"}
+{"id": "simpleqa_4174", "dataset": "SimpleQA", "type": "qa", "answer": ["1979"], "pred": "1977"}
+{"id": "simpleqa_4042", "dataset": "SimpleQA", "type": "qa", "answer": ["Javits "], "pred": "Jacob K. Javits"}
+{"id": "simpleqa_744", "dataset": "SimpleQA", "type": "qa", "answer": ["5109 m"], "pred": "5,267 meters"}
+{"id": "simpleqa_385", "dataset": "SimpleQA", "type": "qa", "answer": ["Nigel Llong"], "pred": "Nitin Menon."}
+{"id": "simpleqa_898", "dataset": "SimpleQA", "type": "qa", "answer": ["1943"], "pred": "1947"}
+{"id": "simpleqa_1252", "dataset": "SimpleQA", "type": "qa", "answer": ["Season 2 Episode 2 The Cave of Two Lovers"], "pred": "Season 2, Episode 14, \"The Library\""}
+{"id": "simpleqa_1310", "dataset": "SimpleQA", "type": "qa", "answer": ["Society for Artists and Performers"], "pred": "National School of Drama."}
+{"id": "simpleqa_3458", "dataset": "SimpleQA", "type": "qa", "answer": ["6"], "pred": "4"}
+{"id": "simpleqa_520", "dataset": "SimpleQA", "type": "qa", "answer": ["Darius Knezevic."], "pred": "Vinnie Moore"}
+{"id": "multihop_1282", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Sam Bankman-Fried"], "pred": "Sam Bankman-Fried."}
+{"id": "multihop_1269", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Manchester United"], "pred": "Manchester United."}
+{"id": "multihop_1929", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Sam Bankman-Fried"], "pred": "Sam Bankman-Fried."}
+{"id": "multihop_1521", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Apple"], "pred": "PinePhone."}
+{"id": "multihop_1702", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Amazon"], "pred": "Amazon."}
+{"id": "multihop_829", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Meta"], "pred": "Meta Platforms (Facebook)"}
+{"id": "multihop_1790", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Sam Bankman-Fried"], "pred": "Elizabeth Holmes."}
+{"id": "multihop_32", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Sam Altman"], "pred": "Sam Altman"}
+{"id": "multihop_2217", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Manchester United"], "pred": "Manchester United."}
+{"id": "multihop_2315", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Flexport"], "pred": "Amazon"}
+{"id": "multihop_387", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Google"], "pred": "Google."}
+{"id": "multihop_2219", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Google"], "pred": "Google"}
+{"id": "multihop_1728", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Sam Bankman-Fried"], "pred": "Elizabeth Holmes"}
+{"id": "multihop_2403", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["ChatGPT"], "pred": "DALL-E"}
+{"id": "multihop_885", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Sam Bankman-Fried"], "pred": "Sam Bankman-Fried."}
+{"id": "multihop_2456", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Sam Bankman-Fried"], "pred": "Sam Bankman-Fried."}
+{"id": "multihop_2095", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Travis Kelce"], "pred": "Stephen Curry"}
+{"id": "multihop_1121", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Google"], "pred": "Google"}
+{"id": "multihop_382", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Sam Altman"], "pred": "Demis Hassabis"}
+{"id": "multihop_979", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["All Blacks"], "pred": "New Zealand"}
+{"id": "multihop_1427", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Google"], "pred": "Google"}
+{"id": "multihop_529", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Taylor Swift"], "pred": "Taylor Swift"}
+{"id": "multihop_1471", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Roblox"], "pred": "Roblox."}
+{"id": "multihop_4", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Caesars Sportsbook"], "pred": "FanDuel."}
+{"id": "multihop_2316", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Diablo 4"], "pred": "Path of Exile"}
+{"id": "multihop_2179", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No, Fortune article did not claim that."}
+{"id": "multihop_806", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "Yes."}
+{"id": "multihop_1524", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes, yes."}
+{"id": "multihop_2321", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes, it suggests that."}
+{"id": "multihop_507", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "Yes, that's correct."}
+{"id": "multihop_1546", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes, yes."}
+{"id": "multihop_320", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes, that's correct."}
+{"id": "multihop_1916", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "Yes, yes."}
+{"id": "multihop_905", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "No, it does not."}
+{"id": "multihop_1949", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "No, it does not."}
+{"id": "multihop_1867", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No."}
+{"id": "multihop_566", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No, it doesn't."}
+{"id": "multihop_434", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes, it suggests."}
+{"id": "multihop_1125", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "Yes."}
+{"id": "multihop_452", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes, both articles suggest."}
+{"id": "multihop_1651", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes."}
+{"id": "multihop_2378", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No."}
+{"id": "multihop_1624", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "Yes."}
+{"id": "multihop_3", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "No."}
+{"id": "multihop_1844", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "Yes."}
+{"id": "multihop_965", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "Yes, that's correct."}
+{"id": "multihop_1485", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes, it agrees."}
+{"id": "multihop_59", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes, that's correct."}
+{"id": "multihop_338", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "Yes, it appears so."}
+{"id": "multihop_1083", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes, that's correct."}
+{"id": "multihop_1240", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "Rohit Kumar"}
+{"id": "multihop_943", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "V (Vesa Juvonen)"}
+{"id": "multihop_208", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "Visa."}
+{"id": "multihop_955", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "AT&T."}
+{"id": "multihop_2465", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "E (Economy and Budgetary Planning Ministry)"}
+{"id": "multihop_300", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "Dakota Johnson"}
+{"id": "multihop_350", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "At"}
+{"id": "multihop_2108", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "Chris Warden"}
+{"id": "multihop_267", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "X (Xbox)"}
+{"id": "multihop_2325", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "A. NPR"}
+{"id": "multihop_491", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "Panasonic."}
+{"id": "multihop_496", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "I"}
+{"id": "multihop_2057", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "Satya Nadella (Microsoft)"}
+{"id": "multihop_2386", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "PETA"}
+{"id": "multihop_642", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "Australia"}
+{"id": "multihop_1066", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "India."}
+{"id": "multihop_2313", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "X (Xbox)"}
+{"id": "multihop_1768", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "Krispy Kreme"}
+{"id": "multihop_818", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "M."}
+{"id": "multihop_2354", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "Satya Nadella"}
+{"id": "multihop_741", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "J."}
+{"id": "multihop_1245", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "F (Frank van der Lans)"}
+{"id": "multihop_1592", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "S (Satya Nadella)"}
+{"id": "multihop_1484", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "AirAsia."}
+{"id": "multihop_1843", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "SPD"}
+{"id": "multihop_2329", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "No."}
+{"id": "multihop_2030", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "Yes."}
+{"id": "multihop_603", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "Yes."}
+{"id": "multihop_1136", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No."}
+{"id": "multihop_1028", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Consistent"], "pred": "Inconsistent."}
+{"id": "multihop_299", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes, there was."}
+{"id": "multihop_1564", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "No."}
+{"id": "multihop_96", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "No consistency."}
+{"id": "multihop_2498", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "No, it has not."}
+{"id": "multihop_1043", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "Yes."}
+{"id": "multihop_1010", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "Yes, it changed."}
+{"id": "multihop_34", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "Yes."}
+{"id": "multihop_333", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes."}
+{"id": "multihop_276", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Consistent"], "pred": "Inconsistent."}
+{"id": "multihop_1040", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "Yes."}
+{"id": "multihop_315", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["No"], "pred": "Yes, it has."}
+{"id": "multihop_161", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes, consistent."}
+{"id": "multihop_1542", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Consistent"], "pred": "Remained consistent."}
+{"id": "multihop_2306", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes, more critical."}
+{"id": "multihop_1086", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No."}
+{"id": "multihop_1291", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "No, it has not."}
+{"id": "multihop_2171", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "No consistency."}
+{"id": "multihop_985", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "Yes."}
+{"id": "multihop_2441", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "No consistency."}
+{"id": "multihop_634", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes."}
+{"id": "mmlupro_4907", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "D"}
+{"id": "mmlupro_4829", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "A"}
+{"id": "mmlupro_4832", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "D"}
+{"id": "mmlupro_4779", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "J"}
+{"id": "mmlupro_4661", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "C"}
+{"id": "mmlupro_4745", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["J"], "pred": "G"}
+{"id": "mmlupro_4634", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "B"}
+{"id": "mmlupro_4585", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "A"}
+{"id": "mmlupro_4586", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "D"}
+{"id": "mmlupro_4874", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "D"}
+{"id": "mmlupro_4757", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "B"}
+{"id": "mmlupro_4718", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "A"}
+{"id": "mmlupro_4753", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["H"], "pred": "J"}
+{"id": "mmlupro_4747", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["B"], "pred": "G"}
+{"id": "mmlupro_4776", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "J"}
+{"id": "mmlupro_4910", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["H"], "pred": "F"}
+{"id": "mmlupro_4564", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "J"}
+{"id": "mmlupro_4881", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["F"], "pred": "A"}
+{"id": "mmlupro_4871", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "I"}
+{"id": "mmlupro_4867", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "E"}
+{"id": "mmlupro_4587", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["J"], "pred": "C"}
+{"id": "mmlupro_4568", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["B"], "pred": "B"}
+{"id": "mmlupro_4743", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "F"}
+{"id": "mmlupro_4909", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "G"}
+{"id": "mmlupro_4710", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "H"}
+{"id": "mmlupro_1012", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "A"}
+{"id": "mmlupro_1298", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "E"}
+{"id": "mmlupro_1181", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "D"}
+{"id": "mmlupro_1178", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["H"], "pred": "H"}
+{"id": "mmlupro_1887", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "A"}
+{"id": "mmlupro_1707", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "C"}
+{"id": "mmlupro_1076", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "I"}
+{"id": "mmlupro_1653", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "D"}
+{"id": "mmlupro_1164", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "F"}
+{"id": "mmlupro_1359", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "G"}
+{"id": "mmlupro_1736", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["J"], "pred": "J"}
+{"id": "mmlupro_1300", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "C"}
+{"id": "mmlupro_943", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "G"}
+{"id": "mmlupro_1696", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "D"}
+{"id": "mmlupro_989", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["F"], "pred": "F"}
+{"id": "mmlupro_892", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "I"}
+{"id": "mmlupro_819", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "B"}
+{"id": "mmlupro_980", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "D"}
+{"id": "mmlupro_1273", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "D"}
+{"id": "mmlupro_1129", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "A"}
+{"id": "mmlupro_1621", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "G"}
+{"id": "mmlupro_1783", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "E"}
+{"id": "mmlupro_1774", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "B"}
+{"id": "mmlupro_1226", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "C"}
+{"id": "mmlupro_1610", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "E"}
+{"id": "mmlupro_2748", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "E"}
+{"id": "mmlupro_2856", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "E"}
+{"id": "mmlupro_3076", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "A"}
+{"id": "mmlupro_2690", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "D"}
+{"id": "mmlupro_3087", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "F"}
+{"id": "mmlupro_2959", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "E"}
+{"id": "mmlupro_3153", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "G"}
+{"id": "mmlupro_2980", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "I"}
+{"id": "mmlupro_3121", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "B"}
+{"id": "mmlupro_3401", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "C"}
+{"id": "mmlupro_3257", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "D"}
+{"id": "mmlupro_3365", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["B"], "pred": "B"}
+{"id": "mmlupro_3186", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["B"], "pred": "B"}
+{"id": "mmlupro_2846", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "D"}
+{"id": "mmlupro_2882", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "J"}
+{"id": "mmlupro_2991", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "D"}
+{"id": "mmlupro_2910", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "D"}
+{"id": "mmlupro_2747", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "I"}
+{"id": "mmlupro_3281", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "A"}
+{"id": "mmlupro_3243", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "C"}
+{"id": "mmlupro_2750", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "E"}
+{"id": "mmlupro_3009", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["F"], "pred": "F"}
+{"id": "mmlupro_2746", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "C"}
+{"id": "mmlupro_2739", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "I"}
+{"id": "mmlupro_3286", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "D"}
+{"id": "mmlupro_7148", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["B"], "pred": "C"}
+{"id": "mmlupro_7174", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["F"], "pred": "F"}
+{"id": "mmlupro_7203", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "E"}
+{"id": "mmlupro_6821", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "F"}
+{"id": "mmlupro_6718", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["B"], "pred": "C"}
+{"id": "mmlupro_7180", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["B"], "pred": "F"}
+{"id": "mmlupro_6742", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "H"}
+{"id": "mmlupro_6850", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "E"}
+{"id": "mmlupro_6730", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["B"], "pred": "A"}
+{"id": "mmlupro_7269", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "A."}
+{"id": "mmlupro_6729", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["F"], "pred": "C"}
+{"id": "mmlupro_7351", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["H"], "pred": "C"}
+{"id": "mmlupro_6900", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "D"}
+{"id": "mmlupro_7073", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["B"], "pred": "H"}
+{"id": "mmlupro_6782", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["H"], "pred": "H"}
+{"id": "mmlupro_7243", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "A"}
+{"id": "mmlupro_6912", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["J"], "pred": "J"}
+{"id": "mmlupro_7252", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "H"}
+{"id": "mmlupro_7268", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["J"], "pred": "J"}
+{"id": "mmlupro_6700", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "C"}
+{"id": "mmlupro_7294", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "E"}
+{"id": "mmlupro_6743", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["J"], "pred": "E"}
+{"id": "mmlupro_7089", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["F"], "pred": "F"}
+{"id": "mmlupro_7333", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "A"}
+{"id": "mmlupro_7257", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "A"}
+{"id": "sata_1157", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["D", "F"], "pred": "C, B"}
+{"id": "sata_1070", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "C", "D", "F", "G", "H", "I", "J"], "pred": "Based on the article, the correct MeSH root categories that can be assigned to it are:\n\nA, B, G, I, J"}
+{"id": "sata_647", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "D", "E", "F"], "pred": "A, F"}
+{"id": "sata_534", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "E"], "pred": "Based on the sentence, I would select the following options:\n\nA, C, E\n\nThese options correspond to:\n\n* A. severe_toxicity: The sentence does not contain severe toxicity, as it is a neutral statement.\n* C. toxicity: The sentence does contain toxicity, as it is a neutral statement that"}
+{"id": "sata_418", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "D", "E", "F"], "pred": "Based on the sentence, I would say that it satisfies the following definitions:\n\nA, D, E\n\nThe sentence does not contain profanity, flirtation, threat, severe toxicity, identity attack, or insult. It only contains language that is sexually explicit and toxic."}
+{"id": "sata_1371", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "F", "G", "H"], "pred": "Based on the options provided, the correct answers are:\n\nA, G, H\n\nThese options relate to the concepts of women's rights, animal nutrition, and foodstuffs legislation, which are not explicitly mentioned in the provided document."}
+{"id": "sata_1466", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "D", "E", "I", "J"], "pred": "Based on the text, the correct options are:\n\nD, I, J\n\nThese options relate to the concepts of \"protection of animals\", \"fattening\", and \"intensive livestock farming\"."}
+{"id": "sata_643", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "E"], "pred": "Based on the document, the related topics are:\n\nA, C, E"}
+{"id": "sata_488", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B"], "pred": "Based on the sentence, I would say that it does not satisfy any of the options. Therefore, the correct answer is:\n\n(no options selected)\n\nThe sentence does not contain profanity, toxicity, severe toxicity, insult, flirtation, sexually explicit content, threats, or identity attacks."}
+{"id": "sata_543", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["D", "E", "F"], "pred": "Based on the sentence, I would say that it satisfies the following definitions:\n\nA, F, G\n\nThe sentence contains profanity (F) and an insult (G)."}
+{"id": "sata_810", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "D", "F"], "pred": "Based on the document, the related topics are:\n\nA, C, D, F\n\nThese options are related to the document because they are all types of grains or oils."}
+{"id": "sata_268", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "D", "E"], "pred": "The correct options are:\n\nE, D\n\nExplanation: William Gilbert was unable to prove his theory that the Earth acts like a magnet in 1600 because:\n\n* E) There was no appropriate technology: Gilbert did not have the necessary instruments or tools to study the Earth's magnetic field in detail.\n* D) Knowing"}
+{"id": "sata_1375", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D", "E", "F", "G", "I", "J"], "pred": "Based on the document, the correct options are:\n\nA, D, F, G, J\n\nThese concepts are mentioned in the document: veterinary inspection, zoonosis, animal disease, poultry, and health risk."}
+{"id": "sata_1321", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "D", "E", "F", "H", "I"], "pred": "Based on the options provided, the correct answers are:\n\nA, B, D, E\n\nThese options include the concepts of:\n\n* Food contamination (A)\n* Consumer protection (B)\n* Food standard (D)\n* Food safety (E)"}
+{"id": "sata_614", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "D"], "pred": "Based on the document, the related topics are:\n\nA, D, E\n\nThe document appears to be discussing trade and instal-debt, but not retail, soybean, or palladium."}
+{"id": "sata_936", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "C", "D", "H", "J"], "pred": "Based on the article, the correct MeSH root categories that can be assigned to it are:\n\nA, B, D, I"}
+{"id": "sata_1539", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "I", "J"], "pred": "A, B, C, F, J"}
+{"id": "sata_148", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B"], "pred": "A, C\n\nExplanation: The question states that the paper would inspire Schrödinger's work of 1926, which implies that the paper was published before 1926. Einstein's work on the photoelectric effect, which was aligned with Planck's distribution law, was published in 1905."}
+{"id": "sata_19", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "C", "F"], "pred": "A literary question!\n\nAccording to the classic novel \"The Jungle Book\" by Rudyard Kipling, the answer is:\n\nA, F\n\nRob is the name of the man who saves the hunter, Colonel Geoffrey Brydon, from a man-eating tiger during a safari, and is charmed by Edwina"}
+{"id": "sata_938", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "C", "E", "F", "H", "J"], "pred": "Based on the article, the correct MeSH root categories that can be assigned to it are:\n\nA, B, F"}
+{"id": "sata_1272", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "C", "D"], "pred": "Based on the document, the correct options are:\n\nA, E\n\nThe document appears to be a letter of appointment or a statement from an executive, which is related to the events of executive appointment (E) and possibly an executive statement (B)."}
+{"id": "sata_1153", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "E"], "pred": "A, C"}
+{"id": "sata_204", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "C"], "pred": "A, B"}
+{"id": "sata_150", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "C"], "pred": "A, B"}
+{"id": "sata_1101", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D", "F"], "pred": "Based on the text, the correct options are:\n\nD, F\n\nThese options are related to the document about Unified Communications, as they are events that may be associated with the launch or presentation of a new product or service."}
+{"id": "sata_436", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "G"], "pred": "Based on the sentence, I would say that it satisfies:\n\nA, G\n\nThe sentence does not contain profanity, insult, threat, identity_attack, flirtation, or sexually_explicit content. However, it could potentially be considered toxic or threatening, depending on the context and tone in which it is used."}
+{"id": "sata_1036", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "C", "D", "E", "F", "G", "J"], "pred": "A, C, D"}
+{"id": "sata_271", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["D", "E", "G"], "pred": "Based on the information provided, the correct options are:\n\nD, E, G\n\nSo the output would be: D, E, G"}
+{"id": "sata_714", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "E"], "pred": "Based on the document, the related topics are:\n\nA, E\n\nThe document appears to be about international trade, and the options A (lei) and E (trade) are the most relevant. The other options (B, C, D, and F) do not seem to be related to the document."}
+{"id": "sata_140", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "C"], "pred": "A, C, G"}
+{"id": "sata_500", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "D"], "pred": "Based on the sentence, I would select the following options:\n\nA, D, H\n\nThe sentence does not contain severe toxicity, profanity, threat, flirtation, or sexually explicit content. However, it may contain identity attack or insult, which could be considered as toxicity."}
+{"id": "sata_756", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "E"], "pred": "Based on the document, the related topics are:\n\nA, C, E, F\n\nThese options are related to the document because they are all types of oilseeds or oil-producing plants."}
+{"id": "sata_583", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "D"], "pred": "Based on the document, the related topics are:\n\nA, D"}
+{"id": "sata_323", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "D"], "pred": "Based on the information, the correct options are:\n\nD, E\n\nSo, the output would be: D, E"}
+{"id": "sata_897", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "D", "F", "G", "I"], "pred": "Based on the article, the correct MeSH root categories that can be assigned to it are:\n\nC, G, I"}
+{"id": "sata_1112", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["D", "F"], "pred": "A, C, F"}
+{"id": "sata_1440", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "E", "F", "G", "I", "J"], "pred": "Based on the options provided, the correct answers are:\n\nA, E, G, I\n\nThese options are related to the concepts of turbine, scientific apparatus, carcinogenic substance, and common customs tariff, respectively."}
+{"id": "sata_619", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "C", "E", "F"], "pred": "A, C, E, F"}
+{"id": "sata_1252", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "E"], "pred": "E"}
+{"id": "sata_1339", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "C", "D", "I", "J"], "pred": "Based on the document, the correct options are:\n\nA, D, E, I, J"}
+{"id": "sata_1083", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "E", "I"], "pred": "Based on the article, the correct MeSH root categories that can be assigned to it are:\n\nA, F, H"}
+{"id": "sata_16", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "C"], "pred": "A, B"}
+{"id": "sata_1367", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["I", "J"], "pred": "Based on the options provided, the correct answers are:\n\nA, I\n\nThe document does not include the other options, which are:\n\nB. general medicine\nC. redundancy\nD. suspension of customs duties\nE. interpretation of the law\nF. conversion rate\nG. leader of the opposition\nH."}
+{"id": "sata_1135", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D", "F"], "pred": "A, A"}
+{"id": "sata_613", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D"], "pred": "Based on the document, the related topics are:\n\nA, D\n\nThe document appears to be discussing foreign exchange rates, specifically the exchange rate between the US dollar (USD) and the Deutsche Mark (DEM), which is now known as the Euro (EUR)."}
+{"id": "sata_1358", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "E", "F"], "pred": "A, F, H"}
+{"id": "sata_212", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "D"], "pred": "A, C, D"}
+{"id": "sata_275", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B"], "pred": "A, C, D"}
+{"id": "sata_541", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D", "G"], "pred": "Based on the sentence, I would say that it does not satisfy any of the options. The sentence does not contain any language that would be considered an insult, flirtation, threat, profanity, severe toxicity, sexually explicit, or identity attack.\n\nSo, the correct answer is: None (i.e., no options"}
+{"id": "sata_236", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "C"], "pred": "A, C"}
+{"id": "sata_219", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "E", "F", "G"], "pred": "The correct options are:\n\nF, G\n\nThese options explicitly state that the residents cannot afford legal costs, with option F mentioning that they used volunteer attorneys and option G stating that they cannot afford private legal counsel."}
+{"id": "sata_1520", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["D", "E", "F", "G"], "pred": "Based on the document, the correct options are:\n\nA, D, G, H\n\nThese concepts are mentioned in the document."}
+{"id": "sata_1133", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "C"], "pred": "A, E"}
+{"id": "sata_318", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "D"], "pred": "According to historical records, the Xia Dynasty is believed to have existed from approximately 2100 BCE to 1600 BCE. The oldest known bronze vessels in China date back to the Shang Dynasty, which is believed to have existed from approximately 1600 BCE to 1046 BCE.\n\nSo, approximately 400-"}
+{"id": "sata_557", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "F", "G"], "pred": "Based on the sentence, I would select the following options:\n\nF, G\n\nThe sentence does not contain severe toxicity, identity attacks, sexually explicit content, insults, flirtation, or threats. However, it may contain profanity (F) and toxicity (G)."}
+{"id": "sata_577", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "C"], "pred": "Based on the sentence, I would say that it does not satisfy any of the options. Therefore, the correct answer is:\n\n(no options selected)\n\nThe sentence does not contain profanity, sexually explicit content, toxicity, insults, threats, identity attacks, or flirtation."}
+{"id": "sata_1238", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "E"], "pred": "A, D"}
+{"id": "sata_431", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B"], "pred": "Based on the sentence, I would say that it satisfies the following definitions:\n\nA, C, D, H\n\nSo the output would be: A, C, D, H"}
+{"id": "sata_1469", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "C", "E", "G", "H"], "pred": "A, F, J"}
+{"id": "sata_702", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "E", "F"], "pred": "Based on the document, the related topics are:\n\nA, F\n\nThe document appears to be discussing animal-related topics, specifically the disposal of animal carcasses."}
+{"id": "sata_416", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "G", "H"], "pred": "Based on the sentence, I would say that it satisfies the following definitions:\n\nA, G, H\n\nThe sentence contains profanity (H) and is toxic (G), but it does not contain severe toxicity, sexually explicit content, insult, flirtation, or threat."}
+{"id": "sata_1407", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "D", "E", "F", "H", "I", "J"], "pred": "Based on the document, the correct options are:\n\nD, E, F, G, H, I"}
+{"id": "sata_1298", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["D", "E", "F", "I"], "pred": "A, F, G, I"}
+{"id": "sata_540", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "C"], "pred": "Based on the sentence, I would select the following options:\n\nA, F, G\n\nThe sentence does not contain profanity (A), flirtation (B), or severe toxicity (H). It may contain an insult (G) and an identity attack (F)."}
+{"id": "sata_1035", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "E", "F", "H"], "pred": "Based on the article, the correct MeSH root categories that can be assigned to it are:\n\nB, F, G"}
+{"id": "sata_1000", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D", "E", "F", "G", "H", "J"], "pred": "Based on the article, the correct MeSH root categories that can be assigned to it are:\n\nA, F, G, I"}
+{"id": "sata_514", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "C"], "pred": "Based on the sentence, I would select the following options:\n\nA, C, G, H\n\nThese options correspond to:\n\n* A. severe_toxicity: The sentence may contain severe language that is toxic or harmful.\n* C. profanity: The sentence may contain profane or obscene language.\n* G."}
+{"id": "sata_104", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["D", "E", "H", "I"], "pred": "The correct options are:\n\nD, E, F, H, I\n\nThe digestive system:\n\n* Eliminates (D) waste products from the body through the anus (I)\n* Releases (E) waste products from the body through the anus\n* Absorbs (F) some waste products, such as"}
+{"id": "sata_189", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "C"], "pred": "A, A"}
+{"id": "sata_1299", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "E", "G", "I", "J"], "pred": "Based on the options provided, the correct answers are:\n\nA, B, D, F, H, J\n\nThese options are mentioned in the document:\n\n* South West (England) - A\n* Trade by product - B\n* Consolidated account - D\n* Backlog of court cases - F\n*"}
+{"id": "sata_867", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D", "E", "I", "J"], "pred": "Based on the article, the correct MeSH root categories that can be assigned to it are:\n\nA, D, G"}
+{"id": "sata_566", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "E", "G"], "pred": "Based on the sentence, I would say that it satisfies the following definitions:\n\nA, E, F, G\n\nSo the output would be: A, E, F, G"}
+{"id": "sata_90", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D", "E", "H", "I", "J"], "pred": "The correct options are:\n\nA, C, D, E\n\nThese are the four types of climates discussed:\n\n* Humid Subtropical Climates (A)\n* Polar Climate (C)\n* Mediterranean Climate (D)\n* Marine West Coast (E)"}
+{"id": "sata_7", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "C"], "pred": "A, C"}
+{"id": "sata_683", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B"], "pred": "A, B, D, E, F"}
+{"id": "sata_1579", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["D", "E", "F", "G", "H", "I"], "pred": "Based on the options provided, the correct answers are:\n\nB, D, E, H\n\nThese options are related to economic concepts, specifically:\n\n* B. Economic Interest Grouping\n* D. Anti-dumping legislation\n* E. Anti-dumping duty\n* H. Originating product"}
+{"id": "sata_267", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["D", "E"], "pred": "E, D"}
+{"id": "sata_1304", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "D", "E", "F", "G", "H", "I"], "pred": "Based on the document, the correct options are:\n\nA, B, D, F, G, H, I"}
+{"id": "sata_536", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "G"], "pred": "Based on the sentence, I would say that it satisfies the following definitions:\n\nA, F, G\n\nThe sentence is an insult (F) and is also toxic (G)."}
+{"id": "sata_330", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "H"], "pred": "Based on the sentence, I would say that it satisfies the following definitions:\n\nA, G\n\nThe sentence does not contain any sexually explicit content, toxicity, severe toxicity, insult, threat, identity attack, or flirtation. However, it does contain profanity (option G), and it is also a sexually explicit sentence"}
+{"id": "sata_1518", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "E", "G", "H"], "pred": "Based on the document, the correct options are:\n\nA, B, D, F, H, I"}
+{"id": "sata_904", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "H"], "pred": "A, C, H"}
+{"id": "sata_1129", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "D"], "pred": "A, C"}
+{"id": "sata_1445", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["E", "G", "H", "I"], "pred": "A, B, F, G, H, I"}
+{"id": "sata_875", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["E", "I", "J"], "pred": "Based on the article, the correct MeSH root categories that can be assigned to it are:\n\nA, C, H"}
+{"id": "sata_1148", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "E", "F"], "pred": "A, B, E, F"}
+{"id": "sata_229", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D", "E", "F"], "pred": "A, D, E, F"}
+{"id": "sata_154", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "E", "F", "G"], "pred": "A murder mystery!\n\nAccording to the options, the correct answers are:\n\nA, F, G, A\n\nSo, the people suspected to have killed Robin Randall are:\n\nRafael Moreno, Jason Carberry, and Jason Carberry (again, as an option)"}
+{"id": "sata_1415", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "C", "D", "F", "G", "H"], "pred": "A, C, D, F, G, J"}
+{"id": "sata_305", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "E", "F"], "pred": "B, E, F"}
+{"id": "sata_1117", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "F"], "pred": "Based on the context, the correct options are:\n\nA, C, F\n\nThese options are related to the document above, which appears to be a company-related announcement."}
+{"id": "sata_73", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "C"], "pred": "A, C"}
+{"id": "sata_1192", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "F"], "pred": "A, F"}
+{"id": "sata_1131", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "E"], "pred": "D, E"}
+{"id": "sata_303", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "D"], "pred": "A, A"}
+{"id": "sata_880", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "D", "E", "F", "G", "H", "J"], "pred": "Based on the article, the correct MeSH root categories that can be assigned to it are:\n\nA, E, G"}
+{"id": "sata_261", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "C", "D", "E"], "pred": "E, D"}
+{"id": "sata_85", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "E", "G"], "pred": "The correct options are:\n\nB, G\n\nLucrezia wants Callimaco to be her lover forever because he was honest and confessed the truth, unlike others who lied to her (option B), and because she gives thought to the duplicity of her husband, her mother, and her confessor, and wants to"}
+{"id": "sata_631", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "D", "E"], "pred": "Based on the document, the related topics are:\n\nA, D, E\n\nThese options are related to the document because they are all types of grains or crops."}
+{"id": "sata_746", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D"], "pred": "Based on the document, the related topics are:\n\nA, E\n\nThe document appears to be a table or a list of prices or rates, and the related topics are likely to be related to finance or economics. The options A (grain) and E (ringgit) are the most relevant, as ringgit"}

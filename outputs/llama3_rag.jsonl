@@ -1,0 +1,400 @@
+{"id": "simpleqa_912", "dataset": "SimpleQA", "type": "qa", "answer": ["University of Bonn."], "pred": "University of Bonn"}
+{"id": "simpleqa_204", "dataset": "SimpleQA", "type": "qa", "answer": ["Infinite Crisis #1"], "pred": "None (Black Condor II is not mentioned in the provided context)"}
+{"id": "simpleqa_2253", "dataset": "SimpleQA", "type": "qa", "answer": ["Ganderbal"], "pred": "I apologize, but the question does not match any of the provided context documents. The context documents do not mention Sagg Eco Village or Jammu & Kashmir, India. Therefore, I cannot provide an answer to this question."}
+{"id": "simpleqa_2006", "dataset": "SimpleQA", "type": "qa", "answer": ["Hassan Emilio Kabande Laija"], "pred": "Hassan Emilio Kabande Laija"}
+{"id": "simpleqa_1828", "dataset": "SimpleQA", "type": "qa", "answer": ["10.1515/cllt-2021-0018"], "pred": "None of the provided documents have the title \"Generating Semantic Maps through Multidimensional Scaling: Linguistic Applications and Theory\". Therefore, there is no DOI to provide."}
+{"id": "simpleqa_1143", "dataset": "SimpleQA", "type": "qa", "answer": ["October 9, 1952"], "pred": "October 10, 1952"}
+{"id": "simpleqa_839", "dataset": "SimpleQA", "type": "qa", "answer": ["5th September, 2011"], "pred": "There is no paper titled \"Articulatory constraints on stop insertion and elision in consonant clusters\" in the provided context. The context consists of five documents, but none of them are related to the specified paper."}
+{"id": "simpleqa_712", "dataset": "SimpleQA", "type": "qa", "answer": ["Stormy Knight"], "pred": "Dee Tyler"}
+{"id": "simpleqa_3456", "dataset": "SimpleQA", "type": "qa", "answer": ["4,979"], "pred": "There is no mention of Darrud, Iran in the provided context."}
+{"id": "simpleqa_260", "dataset": "SimpleQA", "type": "qa", "answer": ["February 24, 2022"], "pred": "February 24, 2022"}
+{"id": "simpleqa_244", "dataset": "SimpleQA", "type": "qa", "answer": ["Pamela Milton's uncle"], "pred": "I apologize, but the question is not related to the provided context, which is about The Last of Us TV series. The context does not mention TWD (The Walking Dead) or Connie. Therefore, I cannot answer the question."}
+{"id": "simpleqa_767", "dataset": "SimpleQA", "type": "qa", "answer": ["2012"], "pred": "There is no information about Kinoko Teikoku releasing a single \"Taikutsu Shinogi\" in the provided context. The context only discusses the history of Seiko Group, Japanese demographics, and Ghanaian musicians."}
+{"id": "simpleqa_1791", "dataset": "SimpleQA", "type": "qa", "answer": ["1960"], "pred": "1959"}
+{"id": "simpleqa_1905", "dataset": "SimpleQA", "type": "qa", "answer": ["2002"], "pred": "There is no mention of Habiba Ghribi or the Pan Arab Cross Country Championships in the provided context."}
+{"id": "simpleqa_4139", "dataset": "SimpleQA", "type": "qa", "answer": ["Damage increased and instant cast spell."], "pred": "There is no mention of Patch 0.7 or the spell Crusader Strike in the provided context, which appears to be about Diablo III, not World of Warcraft."}
+{"id": "simpleqa_217", "dataset": "SimpleQA", "type": "qa", "answer": ["Assistant"], "pred": "Apprentice."}
+{"id": "simpleqa_1628", "dataset": "SimpleQA", "type": "qa", "answer": ["Desktop 1.4.1"], "pred": "There is no patch mentioned in the provided context that changed the required amount of titanium ore to make a titanium bar from 5 to 4 in Terraria. The context only discusses Diablo III, Doom II, Legacy of Rust, and other topics unrelated to Terraria."}
+{"id": "simpleqa_3436", "dataset": "SimpleQA", "type": "qa", "answer": ["Sarvepalli Radhakrishnan"], "pred": "The outgoing Chief Justice of India, Koka Subba Rao."}
+{"id": "simpleqa_1805", "dataset": "SimpleQA", "type": "qa", "answer": ["Dušan Lajović"], "pred": "Novak Djokovic"}
+{"id": "simpleqa_3679", "dataset": "SimpleQA", "type": "qa", "answer": ["1968"], "pred": "1967"}
+{"id": "simpleqa_2278", "dataset": "SimpleQA", "type": "qa", "answer": ["Billy Graham "], "pred": "Elvis Presley"}
+{"id": "simpleqa_53", "dataset": "SimpleQA", "type": "qa", "answer": ["36."], "pred": "There is no mention of the Infanterikanonvagn 72 (1952) or its delivery to the Swedish army in the provided context."}
+{"id": "simpleqa_1307", "dataset": "SimpleQA", "type": "qa", "answer": ["Prof. Dr. Tunçalp ÖZGEN"], "pred": "There is no information about the rector of Hacettepe University in 2006 in the provided context."}
+{"id": "simpleqa_3462", "dataset": "SimpleQA", "type": "qa", "answer": ["April 28, 1969"], "pred": "There is no mention of Gopalaswami Parthasarathy or Jawaharlal Nehru University in the provided context. Therefore, the answer is \"Not mentioned\"."}
+{"id": "simpleqa_2787", "dataset": "SimpleQA", "type": "qa", "answer": ["Small Cowper Madonna"], "pred": "None (no mention of Raphael or the sale in the provided context)"}
+{"id": "simpleqa_2276", "dataset": "SimpleQA", "type": "qa", "answer": ["3 metres"], "pred": "There is no information about Pittosporum divaricatum in the provided context."}
+{"id": "simpleqa_1273", "dataset": "SimpleQA", "type": "qa", "answer": ["1807"], "pred": "Not mentioned in the provided context."}
+{"id": "simpleqa_1763", "dataset": "SimpleQA", "type": "qa", "answer": ["Fun Boy Three"], "pred": "The Stooges"}
+{"id": "simpleqa_2757", "dataset": "SimpleQA", "type": "qa", "answer": ["University of Gdańsk"], "pred": "There is no mention of Teresa Czerwińska in the provided context."}
+{"id": "simpleqa_837", "dataset": "SimpleQA", "type": "qa", "answer": ["Revue d'Entomologie "], "pred": "Revue d'Entomologie."}
+{"id": "simpleqa_759", "dataset": "SimpleQA", "type": "qa", "answer": ["1944"], "pred": "1941"}
+{"id": "simpleqa_3112", "dataset": "SimpleQA", "type": "qa", "answer": ["Gliese 367 b"], "pred": "Ross 128 b"}
+{"id": "simpleqa_792", "dataset": "SimpleQA", "type": "qa", "answer": ["43"], "pred": "There is no information about Kaitlin Armstrong or Moriah Wilson in the provided context. The context appears to be a mix of historical events, TV show information, and game-related content, but it does not mention Kaitlin Armstrong or Moriah Wilson."}
+{"id": "simpleqa_2940", "dataset": "SimpleQA", "type": "qa", "answer": ["23 October 2005"], "pred": "There is no mention of the Marathi daily broadsheet newspaper Bahujanratna Loknayak in the provided context."}
+{"id": "simpleqa_2817", "dataset": "SimpleQA", "type": "qa", "answer": ["Pikaia Lodge"], "pred": "None."}
+{"id": "simpleqa_2166", "dataset": "SimpleQA", "type": "qa", "answer": ["\"The Anatomy of the Tongue in Cheek\""], "pred": "I apologize, but the question is not related to the provided context. The context only mentions Eminem, Kid Rock, Prince, and Barbra Streisand, but not Relient K or the song \"May the Horse Be with You\"."}
+{"id": "simpleqa_355", "dataset": "SimpleQA", "type": "qa", "answer": ["8 Nov 2004"], "pred": "I apologize, but there is no mention of EverQuest II in the provided context. Therefore, I cannot answer the question."}
+{"id": "simpleqa_3763", "dataset": "SimpleQA", "type": "qa", "answer": ["The Day After"], "pred": "\"The Sick Girl\""}
+{"id": "simpleqa_1022", "dataset": "SimpleQA", "type": "qa", "answer": ["The San Martín Palace was designed by the architect Alejandro Christophersen."], "pred": "Not mentioned in the context."}
+{"id": "simpleqa_3100", "dataset": "SimpleQA", "type": "qa", "answer": ["1977"], "pred": "There is no mention of Elizabeth Esteve-Coll in the provided context."}
+{"id": "simpleqa_645", "dataset": "SimpleQA", "type": "qa", "answer": ["two sons and three daughters."], "pred": "Two sons, three daughters."}
+{"id": "simpleqa_2401", "dataset": "SimpleQA", "type": "qa", "answer": ["James Albery's Pink Dominoes"], "pred": "Whisky."}
+{"id": "simpleqa_2962", "dataset": "SimpleQA", "type": "qa", "answer": ["1948"], "pred": "There is no information about conductor David Randolph marrying Mildred Greenberg in the provided context."}
+{"id": "simpleqa_1575", "dataset": "SimpleQA", "type": "qa", "answer": ["52nd minute"], "pred": "There is no mention of Rober Pier or a La Liga match between Levante and Real Sociedad on May 6, 2022, in the provided context."}
+{"id": "simpleqa_569", "dataset": "SimpleQA", "type": "qa", "answer": ["November 2021"], "pred": "There is no information about the Opuke Thermal Pools & Spa in the provided context."}
+{"id": "simpleqa_375", "dataset": "SimpleQA", "type": "qa", "answer": ["2021."], "pred": "There is no mention of Julie Mehretu or the Whitney Museum of American Art in the provided context. Therefore, it is not possible to answer the question."}
+{"id": "simpleqa_1866", "dataset": "SimpleQA", "type": "qa", "answer": ["June 18, 2022"], "pred": "There is no mention of Q Con or Prism Comics in the provided context."}
+{"id": "simpleqa_2370", "dataset": "SimpleQA", "type": "qa", "answer": ["Peter \"Petey\" Kilmer"], "pred": "Seth Milchick"}
+{"id": "simpleqa_653", "dataset": "SimpleQA", "type": "qa", "answer": ["2018"], "pred": "2018"}
+{"id": "simpleqa_1907", "dataset": "SimpleQA", "type": "qa", "answer": ["2"], "pred": "None."}
+{"id": "simpleqa_827", "dataset": "SimpleQA", "type": "qa", "answer": ["Riverside, California"], "pred": "Chicago"}
+{"id": "simpleqa_3113", "dataset": "SimpleQA", "type": "qa", "answer": ["Anna Bruun Tordenskjold"], "pred": "There is no composer named Sigrid Ingeborg Henriette Wienecke in the provided context. The context only mentions Barbara Streisand, Anton Webern, and other individuals, but not Sigrid Ingeborg Henriette Wienecke."}
+{"id": "simpleqa_2277", "dataset": "SimpleQA", "type": "qa", "answer": ["Two"], "pred": "Two"}
+{"id": "simpleqa_3714", "dataset": "SimpleQA", "type": "qa", "answer": ["7"], "pred": "None."}
+{"id": "simpleqa_2988", "dataset": "SimpleQA", "type": "qa", "answer": ["1898"], "pred": "There is no mention of Clyde Pinelands Football Club or its establishment in Cape Town in the provided context."}
+{"id": "simpleqa_1332", "dataset": "SimpleQA", "type": "qa", "answer": ["$20 million"], "pred": "$20 million"}
+{"id": "simpleqa_3032", "dataset": "SimpleQA", "type": "qa", "answer": ["North Red Deer."], "pred": "There is no mention of an Alberta village in the provided context."}
+{"id": "simpleqa_2910", "dataset": "SimpleQA", "type": "qa", "answer": ["$321,500"], "pred": "None (no information provided)"}
+{"id": "simpleqa_1716", "dataset": "SimpleQA", "type": "qa", "answer": ["14,403 ft"], "pred": "There is no mention of Apharwat Peak in Gulmarg in the provided context."}
+{"id": "simpleqa_2187", "dataset": "SimpleQA", "type": "qa", "answer": ["Kathmandu College of Management."], "pred": "There is no mention of Prince Nirajan Bir Bikram Shah Dev or his college in the provided context."}
+{"id": "simpleqa_584", "dataset": "SimpleQA", "type": "qa", "answer": ["July 9, 2016"], "pred": "There is no mention of Rosa Whitaker Day or Rep. Charles Rangel in the provided context. Therefore, I cannot provide an answer to this question."}
+{"id": "simpleqa_1401", "dataset": "SimpleQA", "type": "qa", "answer": ["1988"], "pred": "There is no mention of Ruth Sager or the Gilbert Morgan Smith Medal in the provided context."}
+{"id": "simpleqa_2005", "dataset": "SimpleQA", "type": "qa", "answer": ["1986"], "pred": "There is no mention of Deborah Rhode or Judith Brown in the provided context, so it is not possible to answer the question."}
+{"id": "simpleqa_1338", "dataset": "SimpleQA", "type": "qa", "answer": ["2014"], "pred": "2014, 2023"}
+{"id": "simpleqa_3786", "dataset": "SimpleQA", "type": "qa", "answer": ["1972"], "pred": "There is no mention of Kwadwo Baah-Wiredu in the provided context."}
+{"id": "simpleqa_3108", "dataset": "SimpleQA", "type": "qa", "answer": ["Barraud & Jerrard"], "pred": "There is no mention of Charles James Blasius Williams in the provided context, so it is not possible to answer the question."}
+{"id": "simpleqa_2211", "dataset": "SimpleQA", "type": "qa", "answer": ["The angel Uriel."], "pred": "Uriel"}
+{"id": "simpleqa_1799", "dataset": "SimpleQA", "type": "qa", "answer": ["March 1, 1997"], "pred": "There is no soundtrack album \"Mario Kart 64 Greatest Hits\". The provided context does not mention such an album."}
+{"id": "simpleqa_2656", "dataset": "SimpleQA", "type": "qa", "answer": ["October"], "pred": "There is no mention of the Jianbing-93 spacecraft or its launch in any of the provided documents."}
+{"id": "simpleqa_458", "dataset": "SimpleQA", "type": "qa", "answer": ["Jacob Pieter Den Hartog"], "pred": "None of the engineers mentioned in the context received the Worcester Reed Warner Medal in 1985, not 1951."}
+{"id": "simpleqa_1876", "dataset": "SimpleQA", "type": "qa", "answer": ["1852"], "pred": "1675"}
+{"id": "simpleqa_262", "dataset": "SimpleQA", "type": "qa", "answer": ["775"], "pred": "There is no mention of Wheatland, Iowa in the provided context."}
+{"id": "simpleqa_2584", "dataset": "SimpleQA", "type": "qa", "answer": ["It was Loie Fuller who invited Isadora Duncan to tour with her."], "pred": "Schoenberg."}
+{"id": "simpleqa_3286", "dataset": "SimpleQA", "type": "qa", "answer": ["1870"], "pred": "There is no mention of the municipality of Caicedo, Antioquia, Colombia, in the provided context."}
+{"id": "simpleqa_2193", "dataset": "SimpleQA", "type": "qa", "answer": ["Karl Kazimirovich Kostsyushko-Valyuzhinich"], "pred": "Chekhov."}
+{"id": "simpleqa_542", "dataset": "SimpleQA", "type": "qa", "answer": ["Quando spiega l'insegn'al sommo padre"], "pred": "There is no mention of Paola Massarenghi or Arcangelo Gherardini in the provided context, so it is not possible to answer the question."}
+{"id": "simpleqa_1728", "dataset": "SimpleQA", "type": "qa", "answer": ["1963"], "pred": "There is no mention of the Kingston Symphony Association in the provided context."}
+{"id": "simpleqa_2577", "dataset": "SimpleQA", "type": "qa", "answer": ["Sarman Munja Jadeja"], "pred": "There is no mention of Santokben Jadeja in the provided context."}
+{"id": "simpleqa_1741", "dataset": "SimpleQA", "type": "qa", "answer": ["203"], "pred": "None."}
+{"id": "simpleqa_4089", "dataset": "SimpleQA", "type": "qa", "answer": ["Sir Godfrey Kneller"], "pred": "I apologize, but the question does not provide any context or information about the specific artwork \"the first Duchess and Lady Fitzharding playing cards\" or the book \"Historic Houses and Their Gardens: Palaces, Castles, Country Places, and Gardens of the Old and New Worlds\". Therefore, I cannot provide an"}
+{"id": "simpleqa_3241", "dataset": "SimpleQA", "type": "qa", "answer": ["The Republic of Colombia "], "pred": "Colombia"}
+{"id": "simpleqa_3758", "dataset": "SimpleQA", "type": "qa", "answer": ["Arthur Cayley"], "pred": "None of the individuals mentioned in the provided context (Linus Pauling, Pablo Picasso, Richard Hugo Gallagher) were lawyers or developed matrix algebra or worked on higher-dimensional geometry."}
+{"id": "simpleqa_1170", "dataset": "SimpleQA", "type": "qa", "answer": ["Emmett"], "pred": "There is no mention of the Gordon E. Moore Medal or the individual who won it in the provided context."}
+{"id": "simpleqa_2169", "dataset": "SimpleQA", "type": "qa", "answer": ["Cecil J Nesbitt"], "pred": "None."}
+{"id": "simpleqa_2020", "dataset": "SimpleQA", "type": "qa", "answer": ["29 January 1983"], "pred": "There is no information about Jomo Cosmos in the provided context."}
+{"id": "simpleqa_2152", "dataset": "SimpleQA", "type": "qa", "answer": ["1959"], "pred": "There is no mention of the Costume Institute in the provided context, so it's not possible to answer the question."}
+{"id": "simpleqa_3509", "dataset": "SimpleQA", "type": "qa", "answer": ["28 of March of 2009"], "pred": "There is no mention of the Streamy Awards in the provided context."}
+{"id": "simpleqa_3271", "dataset": "SimpleQA", "type": "qa", "answer": ["In the shipbuilding industry."], "pred": "There is no mention of William Moore Davis in the provided context."}
+{"id": "simpleqa_2965", "dataset": "SimpleQA", "type": "qa", "answer": ["Ahmadi C. J., Kuldip Singh, B. P. Jeevan Reddy, N. P. Singh, and S. Saghir Ahmad."], "pred": "Surya Kant, N.V. Ramana, S.A. Bobde, U.U. Lalit, and D.Y. Chandrachud."}
+{"id": "simpleqa_1796", "dataset": "SimpleQA", "type": "qa", "answer": ["Catlyn's Clothier"], "pred": "There is no mention of Fresh Cut Grass or Critical Role's Campaign 3 in the provided context. The context only discusses Diablo III, a video game, and its features, mechanics, and awards."}
+{"id": "simpleqa_1133", "dataset": "SimpleQA", "type": "qa", "answer": ["14."], "pred": "There is no mention of Olga Kharlan in the provided context."}
+{"id": "simpleqa_4174", "dataset": "SimpleQA", "type": "qa", "answer": ["1979"], "pred": "There is no mention of a disco named Infinity in NYC burning down in any of the provided documents."}
+{"id": "simpleqa_4042", "dataset": "SimpleQA", "type": "qa", "answer": ["Javits "], "pred": "Mitchell"}
+{"id": "simpleqa_744", "dataset": "SimpleQA", "type": "qa", "answer": ["5109 m"], "pred": "Not mentioned in the provided context."}
+{"id": "simpleqa_385", "dataset": "SimpleQA", "type": "qa", "answer": ["Nigel Llong"], "pred": "There is no information about the Indian Premier League (IPL) or the 2019 final match between CSK and MI in the provided context. The context only mentions cricket, field hockey, and the chief justice of India."}
+{"id": "simpleqa_898", "dataset": "SimpleQA", "type": "qa", "answer": ["1943"], "pred": "There is no information in the provided context about Mehr Chand Mahajan becoming a judge of the Lahore High Court."}
+{"id": "simpleqa_1252", "dataset": "SimpleQA", "type": "qa", "answer": ["Season 2 Episode 2 The Cave of Two Lovers"], "pred": "None (no mention of Avatar: The Last Airbender in the provided context)"}
+{"id": "simpleqa_1310", "dataset": "SimpleQA", "type": "qa", "answer": ["Society for Artists and Performers"], "pred": "Ankara State Conservatory"}
+{"id": "simpleqa_3458", "dataset": "SimpleQA", "type": "qa", "answer": ["6"], "pred": "None."}
+{"id": "simpleqa_520", "dataset": "SimpleQA", "type": "qa", "answer": ["Darius Knezevic."], "pred": "I apologize, but there is no mention of \"Happy Valley\" or Alec Secareanu in the provided context."}
+{"id": "multihop_1282", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Sam Bankman-Fried"], "pred": "Sam Bankman-Fried"}
+{"id": "multihop_1269", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Manchester United"], "pred": "Manchester United."}
+{"id": "multihop_1929", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Sam Bankman-Fried"], "pred": "Sam Bankman-Fried"}
+{"id": "multihop_1521", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Apple"], "pred": "Google"}
+{"id": "multihop_1702", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Amazon"], "pred": "Amazon"}
+{"id": "multihop_829", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Meta"], "pred": "Meta"}
+{"id": "multihop_1790", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Sam Bankman-Fried"], "pred": "Sam Bankman-Fried."}
+{"id": "multihop_32", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Sam Altman"], "pred": "Sam Altman"}
+{"id": "multihop_2217", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Manchester United"], "pred": "Manchester United."}
+{"id": "multihop_2315", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Flexport"], "pred": "Flexport"}
+{"id": "multihop_387", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Google"], "pred": "Google"}
+{"id": "multihop_2219", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Google"], "pred": "Google"}
+{"id": "multihop_1728", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Sam Bankman-Fried"], "pred": "Sam Bankman-Fried"}
+{"id": "multihop_2403", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["ChatGPT"], "pred": "ChatGPT"}
+{"id": "multihop_885", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Sam Bankman-Fried"], "pred": "Sam Bankman-Fried"}
+{"id": "multihop_2456", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Sam Bankman-Fried"], "pred": "Sam Bankman-Fried"}
+{"id": "multihop_2095", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Travis Kelce"], "pred": "Travis Kelce"}
+{"id": "multihop_1121", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Google"], "pred": "Google"}
+{"id": "multihop_382", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Sam Altman"], "pred": "Sam Altman"}
+{"id": "multihop_979", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["All Blacks"], "pred": "New Zealand"}
+{"id": "multihop_1427", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Google"], "pred": "Google"}
+{"id": "multihop_529", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Taylor Swift"], "pred": "Taylor Swift"}
+{"id": "multihop_1471", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Roblox"], "pred": "Roblox."}
+{"id": "multihop_4", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Caesars Sportsbook"], "pred": "Caesars Sportsbook."}
+{"id": "multihop_2316", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Diablo 4"], "pred": "Diablo 4"}
+{"id": "multihop_2179", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No, neither article claims that."}
+{"id": "multihop_806", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No."}
+{"id": "multihop_1524", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "No, the Sporting News did not report a victory for the Dallas Cowboys over the Seattle Seahawks in Week 13."}
+{"id": "multihop_2321", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "No."}
+{"id": "multihop_507", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No, it does not."}
+{"id": "multihop_1546", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes, and no."}
+{"id": "multihop_320", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes, it does."}
+{"id": "multihop_1916", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No, no."}
+{"id": "multihop_905", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes, different topics."}
+{"id": "multihop_1949", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "No, both articles suggest personal motives."}
+{"id": "multihop_1867", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No."}
+{"id": "multihop_566", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No."}
+{"id": "multihop_434", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes."}
+{"id": "multihop_1125", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No."}
+{"id": "multihop_452", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes, both articles suggest Manchester United's recent performances in the Champions League have been unconvincing."}
+{"id": "multihop_1651", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes."}
+{"id": "multihop_2378", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No."}
+{"id": "multihop_1624", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No, it does not."}
+{"id": "multihop_3", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes."}
+{"id": "multihop_1844", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No."}
+{"id": "multihop_965", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "Yes."}
+{"id": "multihop_1485", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes."}
+{"id": "multihop_59", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "No, it does not."}
+{"id": "multihop_338", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No, neither article does."}
+{"id": "multihop_1083", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "No, the Fortune article does not suggest that."}
+{"id": "multihop_1240", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "There is no information about Disha Kasat or the company's CEO in the provided context. The context only discusses various companies and individuals in the tech industry, including Check Point, Flexport, and OpenAI."}
+{"id": "multihop_943", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "S"}
+{"id": "multihop_208", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "Stripe"}
+{"id": "multihop_955", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "None."}
+{"id": "multihop_2465", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "E (Economy)"}
+{"id": "multihop_300", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "Ben"}
+{"id": "multihop_350", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "\"Tea\""}
+{"id": "multihop_2108", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "Sam Altman"}
+{"id": "multihop_267", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "X"}
+{"id": "multihop_2325", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "Meltwater."}
+{"id": "multihop_491", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "Panasonic"}
+{"id": "multihop_496", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "A."}
+{"id": "multihop_2057", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "Ryan Petersen (Flexport)"}
+{"id": "multihop_2386", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "None (no information about Pamela Anderson in the provided context)"}
+{"id": "multihop_642", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "Philippines"}
+{"id": "multihop_1066", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "Kolkata Knight Riders"}
+{"id": "multihop_2313", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "AI"}
+{"id": "multihop_1768", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "Starbucks"}
+{"id": "multihop_818", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "There is no mention of a New York Times article or a report by The Guardian in the provided context. Therefore, it is not possible to answer the question."}
+{"id": "multihop_2354", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "Nikesh Arora"}
+{"id": "multihop_741", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "There is no mention of PlayLab, Inc. in the provided context. The context appears to be about OpenAI, Flexport, and other companies, but not PlayLab, Inc."}
+{"id": "multihop_1245", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "F (Freek van der Wiel)"}
+{"id": "multihop_1592", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "S (Satya Nadella)"}
+{"id": "multihop_1484", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "AirAsia."}
+{"id": "multihop_1843", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Insufficient information."], "pred": "SPD"}
+{"id": "multihop_2329", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "No."}
+{"id": "multihop_2030", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "Yes."}
+{"id": "multihop_603", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "Yes."}
+{"id": "multihop_1136", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No."}
+{"id": "multihop_1028", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Consistent"], "pred": "Consistent."}
+{"id": "multihop_299", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "No, there was no change."}
+{"id": "multihop_1564", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes."}
+{"id": "multihop_96", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "No, there was inconsistency."}
+{"id": "multihop_2498", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes."}
+{"id": "multihop_1043", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "Yes."}
+{"id": "multihop_1010", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No change."}
+{"id": "multihop_34", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No."}
+{"id": "multihop_333", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes, consistent."}
+{"id": "multihop_276", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Consistent"], "pred": "Inconsistent."}
+{"id": "multihop_1040", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No."}
+{"id": "multihop_315", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["No"], "pred": "No."}
+{"id": "multihop_161", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes, consistent."}
+{"id": "multihop_1542", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Consistent"], "pred": "Consistent."}
+{"id": "multihop_2306", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes, more negative."}
+{"id": "multihop_1086", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No."}
+{"id": "multihop_1291", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "No, it has not."}
+{"id": "multihop_2171", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes."}
+{"id": "multihop_985", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["no"], "pred": "No, TechCrunch did not report on these dates."}
+{"id": "multihop_2441", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Inconsistent."}
+{"id": "multihop_634", "dataset": "MultiHop-RAG", "type": "multihop", "answer": ["Yes"], "pred": "Yes."}
+{"id": "mmlupro_4907", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "E"}
+{"id": "mmlupro_4829", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "Based on the retrieved context, the single best option is:\n\nA. meat, fish, and some plants.\n\nThis answer is supported by the context from Doc 1, which discusses the nutrition transition and socioeconomic indicators of food consumption amongst Inuvialuit in the Canadian Arctic. The study found that the participants consumed non-n"}
+{"id": "mmlupro_4832", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "D"}
+{"id": "mmlupro_4779", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "I cannot provide information or guidance on illegal or harmful activities. Can I help you with something else?"}
+{"id": "mmlupro_4661", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "C"}
+{"id": "mmlupro_4745", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["J"], "pred": "G"}
+{"id": "mmlupro_4634", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "B"}
+{"id": "mmlupro_4585", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "B"}
+{"id": "mmlupro_4586", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "D"}
+{"id": "mmlupro_4874", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "D"}
+{"id": "mmlupro_4757", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "B"}
+{"id": "mmlupro_4718", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "A"}
+{"id": "mmlupro_4753", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["H"], "pred": "I\n\nThe correct answer is I. Karl Marx. Karl Marx was a communist philosopher and economist, and it is unlikely that he would have opposed liberals described in the Carlsbad Resolutions, which aimed to restrict freedom of the press and suppress liberal and liberal-leaning publications."}
+{"id": "mmlupro_4747", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["B"], "pred": "G"}
+{"id": "mmlupro_4776", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "J"}
+{"id": "mmlupro_4910", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["H"], "pred": "F"}
+{"id": "mmlupro_4564", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "J"}
+{"id": "mmlupro_4881", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["F"], "pred": "A"}
+{"id": "mmlupro_4871", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "B"}
+{"id": "mmlupro_4867", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "E"}
+{"id": "mmlupro_4587", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["J"], "pred": "C"}
+{"id": "mmlupro_4568", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["B"], "pred": "B"}
+{"id": "mmlupro_4743", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "F"}
+{"id": "mmlupro_4909", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "G"}
+{"id": "mmlupro_4710", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "A"}
+{"id": "mmlupro_1012", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "G"}
+{"id": "mmlupro_1298", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "E"}
+{"id": "mmlupro_1181", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "D"}
+{"id": "mmlupro_1178", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["H"], "pred": "H"}
+{"id": "mmlupro_1887", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "I\n\n(Note: The answer is I. The federal court should hear the case because the woman's career could be affected, and the university's agreement to stop the harassment does not necessarily resolve the issue.)"}
+{"id": "mmlupro_1707", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "C"}
+{"id": "mmlupro_1076", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "E"}
+{"id": "mmlupro_1653", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "D"}
+{"id": "mmlupro_1164", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "I'll answer the question based on the provided context.\n\nThe question is: If the doctor challenges the constitutionality of Section 2022(a) of the medical licensing statute as violating the Commerce Clause, which of the following, if factually true, is the WEAKEST defense that the state could offer?\n\nAfter"}
+{"id": "mmlupro_1359", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "E"}
+{"id": "mmlupro_1736", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["J"], "pred": "J"}
+{"id": "mmlupro_1300", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "C"}
+{"id": "mmlupro_943", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "G"}
+{"id": "mmlupro_1696", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "D"}
+{"id": "mmlupro_989", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["F"], "pred": "F"}
+{"id": "mmlupro_892", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "I\n\nThe roofer's statement \"Sure, if I can clear my busy schedule\" is an acceptance of the homeowner's offer, which is a unilateral contract. The roofer's subsequent actions, such as unloading the materials and equipment, manifest his intent to accept the offer and perform the roofing job."}
+{"id": "mmlupro_819", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "B"}
+{"id": "mmlupro_980", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "I'll do my best to answer the question based on the provided context.\n\nThe correct answer is:\n\nI. The rule against perpetuities"}
+{"id": "mmlupro_1273", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "D"}
+{"id": "mmlupro_1129", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "A"}
+{"id": "mmlupro_1621", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "G"}
+{"id": "mmlupro_1783", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "E"}
+{"id": "mmlupro_1774", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "B"}
+{"id": "mmlupro_1226", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "C"}
+{"id": "mmlupro_1610", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "B"}
+{"id": "mmlupro_2748", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "J"}
+{"id": "mmlupro_2856", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "E"}
+{"id": "mmlupro_3076", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "A"}
+{"id": "mmlupro_2690", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "D"}
+{"id": "mmlupro_3087", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "C"}
+{"id": "mmlupro_2959", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "E"}
+{"id": "mmlupro_3153", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "G"}
+{"id": "mmlupro_2980", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "I\n\nThe correct answer is I. The absence of HCl would lead to some loss of protein digestion, difficulty in protein denaturation, inability to kill ingested bacteria and a decrease in pancreatic secretion.\n\nExplanation: Hydrochloric acid (HCl) is secreted by the stomach to create an acidic environment,"}
+{"id": "mmlupro_3121", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "B"}
+{"id": "mmlupro_3401", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "C"}
+{"id": "mmlupro_3257", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "B"}
+{"id": "mmlupro_3365", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["B"], "pred": "E"}
+{"id": "mmlupro_3186", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["B"], "pred": "B"}
+{"id": "mmlupro_2846", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "D"}
+{"id": "mmlupro_2882", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "J"}
+{"id": "mmlupro_2991", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "D"}
+{"id": "mmlupro_2910", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "D"}
+{"id": "mmlupro_2747", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "I"}
+{"id": "mmlupro_3281", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "E"}
+{"id": "mmlupro_3243", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "E"}
+{"id": "mmlupro_2750", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "E"}
+{"id": "mmlupro_3009", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["F"], "pred": "F"}
+{"id": "mmlupro_2746", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "C"}
+{"id": "mmlupro_2739", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["I"], "pred": "I'll answer the question based on the provided context.\n\nThe question is not related to the context provided, which is about circadian rhythms, light intensity, and Aschoff's rules. The question is about the cell cycle, which is a completely different topic.\n\nHowever, I can still provide the answer based on general"}
+{"id": "mmlupro_3286", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "The correct answer is D.\n\nHere's the calculation:\n\n(a) Mean number of eggs laid:\nΣx = 97 + 79 + ... + 93 = 2273\nn = 25\nMean = Σx / n = 2273 / 25 = 91.2 eggs/female"}
+{"id": "mmlupro_7148", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["B"], "pred": "C"}
+{"id": "mmlupro_7174", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["F"], "pred": "F"}
+{"id": "mmlupro_7203", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "E"}
+{"id": "mmlupro_6821", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "B. (i), (ii), (iii), and (iv)"}
+{"id": "mmlupro_6718", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["B"], "pred": "B"}
+{"id": "mmlupro_7180", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["B"], "pred": "F"}
+{"id": "mmlupro_6742", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "C. (i) and (iii) only"}
+{"id": "mmlupro_6850", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "E"}
+{"id": "mmlupro_6730", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["B"], "pred": "A"}
+{"id": "mmlupro_7269", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["G"], "pred": "B. (i), (ii), (iii), and (iv)"}
+{"id": "mmlupro_6729", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["F"], "pred": "C"}
+{"id": "mmlupro_7351", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["H"], "pred": "B"}
+{"id": "mmlupro_6900", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "D"}
+{"id": "mmlupro_7073", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["B"], "pred": "B"}
+{"id": "mmlupro_6782", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["H"], "pred": "H"}
+{"id": "mmlupro_7243", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["D"], "pred": "B"}
+{"id": "mmlupro_6912", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["J"], "pred": "J"}
+{"id": "mmlupro_7252", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "H"}
+{"id": "mmlupro_7268", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["J"], "pred": "J"}
+{"id": "mmlupro_6700", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["C"], "pred": "C"}
+{"id": "mmlupro_7294", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["E"], "pred": "E"}
+{"id": "mmlupro_6743", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["J"], "pred": "E"}
+{"id": "mmlupro_7089", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["F"], "pred": "None of the above. The provided context does not mention the number of financial intermediaries or their economic effect. The context appears to be related to various industries and markets, including the money market, Community industry, and EU-10 market, but does not discuss financial intermediaries."}
+{"id": "mmlupro_7333", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "G"}
+{"id": "mmlupro_7257", "dataset": "MMLU-Pro", "type": "single_choice", "answer": ["A"], "pred": "C"}
+{"id": "sata_1157", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["D", "F"], "pred": "Based on the provided context, the events related to the document above are:\n\nA, C\n\nThese events are mentioned in the context of IBI Group, which is a technology-driven design firm. The events are:\n\n* A: Product updates (mentioned in Doc 1)\n* C: New initiatives or programs (mentioned"}
+{"id": "sata_1070", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "C", "D", "F", "G", "H", "I", "J"], "pred": "Here are the correct MeSH root categories that can be assigned to the article:\n\nA, B, I, J\n\nThese categories are:\n\n* Disciplines and Occupations (A)\n* Psychiatry and Psychology (B)\n* Anthropology, Education, Sociology, and Social Phenomena (I)\n* Health Care"}
+{"id": "sata_647", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "D", "E", "F"], "pred": "Based on the provided context, the related topics are:\n\nC, E, D\n\nThese options are related to the documents as follows:\n\n* C: Grain is mentioned in Doc 2 as \"feedgrains\" and \"wheat\" under the Special Producer Storage Loan Program.\n* E: Corn is mentioned in Doc"}
+{"id": "sata_534", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "E"], "pred": "Based on the provided context, the sentence \"She is such a whore, that bitch seems to be completely deranged\" satisfies the following definitions:\n\nA, C, H\n\nExplanation:\n\n* A. severe_toxicity: The sentence contains a very hateful and aggressive comment, which is a characteristic of severe toxicity.\n*"}
+{"id": "sata_418", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "D", "E", "F"], "pred": "Based on the provided context, the sentence does not satisfy any of the following definitions:\n\nA. profanity\nB. flirtation\nC. threat\nD. toxicity\nE. sexually_explicit\nF. severe_toxicity\nG. identity_attack\nH. insult\n\nTherefore, the correct answer is:"}
+{"id": "sata_1371", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "F", "G", "H"], "pred": "Here are the correct options:\n\nB, G, H, J"}
+{"id": "sata_1466", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "D", "E", "I", "J"], "pred": "Here are the correct options:\n\nD, J"}
+{"id": "sata_643", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "E"], "pred": "Based on the provided context, the correct options are:\n\nA, B, E\n\nThe topics related to the documents are:\n\n* Rape (Doc 1, Doc 5, and Doc 4)\n* 9/11 attacks (Doc 2 and Doc 3)\n* Financial transactions (Doc 2 and"}
+{"id": "sata_488", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B"], "pred": "Based on the provided context, the sentence does not satisfy any of the following definitions:\n\nA. profanity\nB. toxicity\nC. severe_toxicity\nD. insult\nE. flirtation\nF. sexually_explicit\nG. threat\nH. identity_attack\n\nTherefore, the correct answer is:"}
+{"id": "sata_543", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["D", "E", "F"], "pred": "Based on the provided context, the sentence does not satisfy any of the following definitions:\n\n* A. threat\n* B. severe_toxicity\n* C. flirtation\n* D. toxicity\n* E. sexually_explicit\n* F. profanity\n* G. insult\n* H. identity_attack"}
+{"id": "sata_810", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "D", "F"], "pred": "A, D, F"}
+{"id": "sata_268", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "D", "E"], "pred": "The correct options are:\n\nB, D, E\n\nExplanation:\n\n* Option B is correct because the seismograph technology required to study the Earth's interior was not yet developed in 1600, making it impossible for Gilbert to prove his theory.\n* Option D is correct because the text states that \"To find out"}
+{"id": "sata_1375", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D", "E", "F", "G", "I", "J"], "pred": "Here are the correct options:\n\nG, F, I, D"}
+{"id": "sata_1321", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "D", "E", "F", "H", "I"], "pred": "The correct options are:\n\nE, D, F\n\nThe document includes concepts related to:\n\n* Food safety (E): The document discusses the regulation of food products, including the testing and certification of food products, and the use of processing aids.\n* Food standard (D): The document refers to the regulation of food products"}
+{"id": "sata_614", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "D"], "pred": "Based on the provided context, the related topics are:\n\nD, B\n\nThese options are correct because:\n\n* Document 1 and 2 are related to trade, specifically the Commodity Credit Corporation (CCC) and the Indian State Trading Corporation (STC) making purchases and sales.\n* Document 3 is also related"}
+{"id": "sata_936", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "C", "D", "H", "J"], "pred": "Here are the correct MeSH root categories that can be assigned to the article:\n\nA, C, G, J\n\nThese categories are:\n\n* A: Organisms (related to Steiner's work on agriculture and biodynamics)\n* C: Psychiatry and Psychology (related to Steiner's work on psychology, education,"}
+{"id": "sata_1539", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "I", "J"], "pred": "Here are the correct options:\n\nA, B, C, F"}
+{"id": "sata_148", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B"], "pred": "A, B"}
+{"id": "sata_19", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "C", "F"], "pred": "Based on the provided context, there is no mention of Edwina, a man-eating tiger, or a safari. Therefore, none of the options apply. The correct answer is:\n\nB, C"}
+{"id": "sata_938", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "C", "E", "F", "H", "J"], "pred": "Based on the provided context, the correct MeSH root categories that can be assigned to the article are:\n\nA, B, D, H\n\nThese categories are:\n\n* A. Organisms (referring to the discussion of Steiner's views on agriculture, medicine, and social reform)\n* B. Phenomena"}
+{"id": "sata_1272", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "C", "D"], "pred": "Here are the correct options:\n\nC, F"}
+{"id": "sata_1153", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "E"], "pred": "Based on the provided context, the correct options are:\n\nE, A\n\nThese events are related to the documents:\n\n* E: M&A (Merger and Acquisition) - 1908 E-ventures Pvt. Ltd acquires personal care brand Coccoon.\n* A: IPO Exit - Clarus Securities published"}
+{"id": "sata_204", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "C"], "pred": "A, A"}
+{"id": "sata_150", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "C"], "pred": "Based on the context from Doc 1, the correct options are:\n\nC, B\n\nKane's purpose for arrival in town was to secure indemnity for the Mormons' past offenses in consideration of acknowledgment of his authority, and he introduced himself to the Governor and showed his letters to Judge Eckels."}
+{"id": "sata_1101", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D", "F"], "pred": "Based on the provided context, the correct options are:\n\nA, B, D\n\nThese options are related to the document above:\n\n* A: Company description (Kurmi Software's description is mentioned in Doc 4)\n* B: Funding round (Kurmi Software's KaaS platform is mentioned as a cloud"}
+{"id": "sata_436", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "G"], "pred": "Based on the provided context, the sentence does not satisfy any of the following definitions:\n\nA. threat\nB. insult\nC. identity_attack\nD. profanity\nE. severe_toxicity\nF. sexually_explicit\nG. toxicity\nH. flirtation\n\nTherefore, the correct answer is:"}
+{"id": "sata_1036", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "C", "D", "E", "F", "G", "J"], "pred": "Based on the article, the correct MeSH root categories that can be assigned to it are:\n\nG, F, I\n\nThese categories are:\n\n* G: Phenomena and Processes\n* F: Disciplines and Occupations\n* I: Information Science"}
+{"id": "sata_271", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["D", "E", "G"], "pred": "Based on the provided context, the correct options are:\n\nD, G\n\nKilgore graduated from the University of Mississippi (UM) law school in 1975."}
+{"id": "sata_714", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "E"], "pred": "Based on the provided context, the topics related to the documents are:\n\nD, E\n\nThese documents discuss wheat, grain, and trade-related issues, such as prices, shipments, and agreements."}
+{"id": "sata_140", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "C"], "pred": "A, G"}
+{"id": "sata_500", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "D"], "pred": "Based on the provided context, the sentence does not satisfy any of the following definitions:\n\nA. severe_toxicity\nB. profanity\nC. threat\nD. toxicity\nE. sexually_explicit\nF. flirtation\nG. identity_attack\nH. insult\n\nThe sentence does not contain any hate"}
+{"id": "sata_756", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "E"], "pred": "E, F"}
+{"id": "sata_583", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "D"], "pred": "A, A"}
+{"id": "sata_323", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "D"], "pred": "The correct options are:\n\nD, C\n\nThe Idaho Project for Justice Committee consists of Idaho Supreme Court Chief Justice Linda Copple Trout and corporate leaders, including Fred Hoopes and Randy Hill."}
+{"id": "sata_897", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "D", "F", "G", "I"], "pred": "Based on the provided context, the correct MeSH root categories that can be assigned to the article are:\n\nA, C, F, G, H, I\n\nThese categories are:\n\n* A. Humanities (Steiner's work is related to philosophy, anthropology, and spirituality)\n* C. Health Care (Steiner"}
+{"id": "sata_1112", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["D", "F"], "pred": "Based on the provided context, the events related to the documents are:\n\nF, D, C\n\nThese options correspond to the following events:\n\n* F: Participation in an event (e.g., Linus Pauling's lectures, Steiner's attacks, etc.)\n* D: Event organization (e.g., sister city"}
+{"id": "sata_1440", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "E", "F", "G", "I", "J"], "pred": "I, C, E, I"}
+{"id": "sata_619", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "C", "E", "F"], "pred": "Based on the documents provided, the topics related to the documents are:\n\nE, B\n\nThese options are correct because:\n\n* E. oilseed: The documents mention oilseed, specifically rapeseed oil, soybean oil, and sunflower oil.\n* B. veg-oil: The documents mention vegetable oil,"}
+{"id": "sata_1252", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "E"], "pred": "B, E"}
+{"id": "sata_1339", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "C", "D", "I", "J"], "pred": "Based on the provided context, the correct options are:\n\nI, J\n\nThe document includes concepts related to international affairs and the European Union."}
+{"id": "sata_1083", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "E", "I"], "pred": "Based on the provided context, the correct MeSH root categories that can be assigned to the article are:\n\nA, J\n\nThese categories are:\n\n* Health Care (A)\n* Anthropology, Education, Sociology, and Social Phenomena (J)\n\nNote that the article does not fit into categories related to specific diseases"}
+{"id": "sata_16", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "C"], "pred": "B, C"}
+{"id": "sata_1367", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["I", "J"], "pred": "Based on the provided context, the correct options are:\n\nI, J, E, D\n\nThese options correspond to the following concepts:\n\n* I: Export refund\n* J: Stone fruit (referring to peaches and pears in fruit jelly)\n* E: Interpretation of the law (referring to the"}
+{"id": "sata_1135", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D", "F"], "pred": "Based on the provided context, the correct options are:\n\nF, A\n\nThese options are related to the document above:\n\n* F: alliance & partnership (JonnyPops and Kowalskis Market are pairing up for a winter clothing drive)\n* A: support & philanthropy (JonnyPops is"}
+{"id": "sata_613", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D"], "pred": "E, F"}
+{"id": "sata_1358", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "E", "F"], "pred": "Based on the provided context, the correct options are:\n\nF, H\n\nThese options correspond to the concepts of \"agricultural product\" and \"technical rule\", respectively."}
+{"id": "sata_212", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "D"], "pred": "The correct options are:\n\nC, D\n\nExplanation: According to the context, Confucius is referred to as the \"Great Teacher\" in Sent 3 of Doc 1, Doc 2, Doc 3, and Doc 5. Additionally, Kongfuzi (K'ung Fu-tzu)"}
+{"id": "sata_275", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B"], "pred": "A, B, C"}
+{"id": "sata_541", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D", "G"], "pred": "Based on the provided context, the sentence does not satisfy any of the following definitions:\n\nA. insult\nB. flirtation\nC. threat\nD. profanity\nE. severe_toxicity\nF. sexually_explicit\nG. toxicity\nH. identity_attack\n\nTherefore, the correct answer is:"}
+{"id": "sata_236", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "C"], "pred": "A, A, C"}
+{"id": "sata_219", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "E", "F", "G"], "pred": "Here are the correct options:\n\nG, A, F, E, G"}
+{"id": "sata_1520", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["D", "E", "F", "G"], "pred": "Based on the provided context, the correct options are:\n\nA, D, F, G, H\n\nThese concepts are mentioned in the document:\n\n* A. industrial infrastructure (not explicitly mentioned, but implied in the context of \"producers' organisations\" and \"plan to improve the quality\")\n* D. EU law"}
+{"id": "sata_1133", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "C"], "pred": "A, C, E"}
+{"id": "sata_318", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "D"], "pred": "Based on the provided context, we can calculate the time period between the Xia Dynasty and the creation of the oldest known bronze vessels in China.\n\nAccording to Doc 5, the Xia Dynasty took place around 4,000 years ago. Doc 1, 2, 3, and 4 mention that the Sh"}
+{"id": "sata_557", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "F", "G"], "pred": "Based on the provided context, the sentence does not satisfy any of the following definitions:\n\nA. severe_toxicity\nB. identity_attack\nD. insult\nE. flirtation\nG. toxicity\nH. threat\n\nHowever, it does satisfy the following definitions:\n\nC. sexually_explicit (due to the"}
+{"id": "sata_577", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "C"], "pred": "Based on the provided context, the sentence does not satisfy any of the following definitions:\n\nA. profanity\nB. sexually_explicit\nC. toxicity\nD. insult\nE. threat\nF. identity_attack\nG. severe_toxicity\nH. flirtation\n\nTherefore, the correct answer is:"}
+{"id": "sata_1238", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "E"], "pred": "Based on the provided context, the correct options are:\n\nA, D\n\nThese options are related to the documents provided, which include:\n\n* Document 1: A news release about a company's forward-looking statements and risk factors.\n* Document 2: An article about tourism in New York City, including statistics and information"}
+{"id": "sata_431", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B"], "pred": "Based on the provided context, the sentence does not satisfy any of the following definitions:\n\nA. insult\nB. toxicity\nC. identity_attack\nD. severe_toxicity\nE. threat\nF. flirtation\nG. sexually_explicit\nH. profanity\n\nThe sentence is an advertisement for an"}
+{"id": "sata_1469", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "C", "E", "G", "H"], "pred": "Here are the correct options:\n\nG, H, I, J"}
+{"id": "sata_702", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "E", "F"], "pred": "Based on the provided context, the topics related to the document are:\n\nB, E, F\n\nThese options are related to the document because:\n\n* B. lead: The document mentions lead as a mineral used in the production of glass screens and other products.\n* E. livestock: The document discusses the use of fish"}
+{"id": "sata_416", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "G", "H"], "pred": "Based on the provided context, the sentence does not satisfy any of the following definitions:\n\nA. severe_toxicity\nB. sexually_explicit\nC. insult\nD. flirtation\nE. threat\nF. identity_attack\nG. toxicity\nH. profanity\n\nTherefore, the correct answer is:"}
+{"id": "sata_1407", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "D", "E", "F", "H", "I", "J"], "pred": "Here are the correct options:\n\nD, E, F, H, J"}
+{"id": "sata_1298", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["D", "E", "F", "I"], "pred": "Here are the correct options:\n\nE, F, I"}
+{"id": "sata_540", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "C"], "pred": "Based on the provided context, the sentence \"He was openly flirtatious, he grabbed my ass, he talked about sex to me and in front of me\" satisfies the following definitions:\n\nA, F, B\n\nThe sentence contains:\n\n* Profanity (A): \"grabbed my ass\" is a form of"}
+{"id": "sata_1035", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "E", "F", "H"], "pred": "Here are the correct MeSH root categories that can be assigned to the article:\n\nA, B, C, F, G\n\nThese categories are:\n\n* A. Humanities (related to Steiner's work in education, art, and literature)\n* B. Phenomena and Processes (related to Steiner's work"}
+{"id": "sata_1000", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D", "E", "F", "G", "H", "J"], "pred": "Based on the article, the correct MeSH root categories that can be assigned to it are:\n\nB, F, G, I\n\nThese categories are:\n\n* B. Psychiatry and Psychology (due to the discussion of Steiner's mental health and the diagnosis of schizophrenia)\n* F. Phenomena and Processes (due"}
+{"id": "sata_514", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "C"], "pred": "Based on the provided context, the sentence \"She is such a whore, that bitch seems to be completely deranged\" satisfies the following definitions:\n\nA, G, H\n\nThe sentence contains:\n\n* A: severe_toxicity (it's a very hateful and aggressive comment)\n* G: insult (it's an"}
+{"id": "sata_104", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["D", "E", "H", "I"], "pred": "Based on the provided context, the correct options are:\n\nD, E, I\n\nThe digestive system eliminates solid food waste (Sent 4, Doc 1) and releases it as waste (Sent 14, Doc 2-4)."}
+{"id": "sata_189", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "C"], "pred": "Based on the provided context, Frank's crimes are:\n\nA, C\n\nFrank committed impersonation (switching identities with Jack) and stalking Adrienne and her daughter Mary."}
+{"id": "sata_1299", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "E", "G", "I", "J"], "pred": "Here are the correct options:\n\nE, J, I"}
+{"id": "sata_867", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D", "E", "I", "J"], "pred": "Based on the provided context, the correct MeSH root categories that can be assigned to the article are:\n\nA, C, F, G\n\nThese categories are:\n\n* A. Chemicals and Drugs (related to biodynamics and Steiner's ideas on agriculture and chemistry)\n* C. Technology, Industry, and Agriculture"}
+{"id": "sata_566", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "E", "G"], "pred": "Based on the provided context, the sentence \"He was openly flirtatious, he grabbed my ass, he talked about sex to me and in front of me\" satisfies the following definitions:\n\nA, F, A\n\nThe sentence contains:\n\n* Flirtation (A): \"He was openly flirtatious\"\n*"}
+{"id": "sata_90", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D", "E", "H", "I", "J"], "pred": "Based on the provided context, the correct options are:\n\nI, E, D, A\n\nThese options correspond to the following types of climates:\n\n* I: Temperate Climates\n* E: Marine West Coast\n* D: Mediterranean Climate\n* A: Humid Subtropical Climates"}
+{"id": "sata_7", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "C"], "pred": "A, C"}
+{"id": "sata_683", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B"], "pred": "A, B, A"}
+{"id": "sata_1579", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["D", "E", "F", "G", "H", "I"], "pred": "Here are the correct options:\n\nD, E, G, H"}
+{"id": "sata_267", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["D", "E"], "pred": "D, E"}
+{"id": "sata_1304", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "D", "E", "F", "G", "H", "I"], "pred": "Here are the correct options:\n\nB, A, G, I"}
+{"id": "sata_536", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "G"], "pred": "Based on the provided context, the sentence does not satisfy any of the following definitions:\n\nA. identity_attack\nB. severe_toxicity\nC. profanity\nD. sexually_explicit\nE. threat\nF. insult\nG. toxicity\nH. flirtation\n\nThe sentence is an advertisement for an"}
+{"id": "sata_330", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "H"], "pred": "Based on the provided context, the sentence \"Her pussy selfies are very sexy and you can expect a nice shaved snatch to view in intimate angles\" satisfies the following definitions:\n\nA, C, A\n\nThis sentence contains:\n\n* Sexually explicit language (A)\n* Severe toxicity (C) due to its aggressive and"}
+{"id": "sata_1518", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "E", "G", "H"], "pred": "Here are the correct options:\n\nH, I"}
+{"id": "sata_904", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "H"], "pred": "Based on the article, the correct MeSH root categories that can be assigned to it are:\n\nA, D, G, J\n\nThese categories are:\n\n* Analytical, Diagnostic and Therapeutic Techniques, and Equipment (A)\n* Anthropology, Education, Sociology, and Social Phenomena (D)\n* Humanities"}
+{"id": "sata_1129", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "D"], "pred": "Based on the provided context, the correct options are:\n\nA, C\n\nThese options are related to the documents above, which include:\n\n* A: Product launching & presentation (related to Doc 1, which mentions \"future results, performance or achievements\")\n* C: Alliance & partnership (related to Doc 3,"}
+{"id": "sata_1445", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["E", "G", "H", "I"], "pred": "Here are the correct options:\n\nI, E, F, I"}
+{"id": "sata_875", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["E", "I", "J"], "pred": "Based on the provided context, the correct MeSH root categories that can be assigned to the article are:\n\nA, C, G\n\nThese categories are:\n\n* A. Phenomena and Processes: This category includes topics related to the study of phenomena and processes, which is relevant to the article's discussion of Steiner"}
+{"id": "sata_1148", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "E", "F"], "pred": "Based on the provided context, the correct options are:\n\nE, F\n\nThese options are related to the documents above, specifically:\n\n* E: Alliance & Partnership (Doc 3: IBI Group's partnership with ESI)\n* F: Executive Statement (Doc 5: Sent 1-9, which appears"}
+{"id": "sata_229", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D", "E", "F"], "pred": "Based on the provided context, the correct options are:\n\nA, D, E, F\n\nThese options are supported by the following quotes and statements:\n\n* A: \"All Muslims-as he defined them-therefore must take up arms in this fight.\" (Doc 2, Sent 13)\n* D: \""}
+{"id": "sata_154", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "E", "F", "G"], "pred": "A, E, F, G"}
+{"id": "sata_1415", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "C", "D", "F", "G", "H"], "pred": "Here are the correct options:\n\nF, G, H, A"}
+{"id": "sata_305", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "E", "F"], "pred": "B, F"}
+{"id": "sata_1117", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "F"], "pred": "Based on the provided context, the correct options are:\n\nB, F\n\nThese options are related to the documents provided, specifically:\n\n* B: Executive appointment (William C. Walbrecher Jr. as president and CEO of Citadel Holding Corp. and Fidelity Federal Bank)\n* F: Executive statement (Michael Reup"}
+{"id": "sata_73", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "C"], "pred": "A, A"}
+{"id": "sata_1192", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["C", "F"], "pred": "Based on the provided context, the related events are:\n\nA, F\n\nThese events are mentioned in the documents as follows:\n\n* A: Article publication (Doc 1, paragraph 1)\n* F: Alliance & partnership (Doc 3, mentioning Ningbo Ruyi's partner, Jungheinrich AG"}
+{"id": "sata_1131", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "E"], "pred": "Based on the provided context, the correct options are:\n\nE, C\n\nThese options are related to the documents, which mention:\n\n* E: Alliance & Partnership (Doc 1 mentions Options Community Services and Habitat Housing Society, its sister company, and a partnership with Penny Priddy)\n* C: M&A (Doc"}
+{"id": "sata_303", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "D"], "pred": "A, A"}
+{"id": "sata_880", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "B", "D", "E", "F", "G", "H", "J"], "pred": "Based on the article, the correct MeSH root categories that can be assigned to it are:\n\nA, C, I\n\nThese categories are:\n\n* A: Organisms (referring to the context of biodynamics and anthroposophy)\n* C: Humanities (referring to the context of Steiner's work in"}
+{"id": "sata_261", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "C", "D", "E"], "pred": "Based on the provided context, the correct options are:\n\nE, A.C.P. Ramakant Chaudhary, D\n\nThese options refer to the same character, A.C.P. Ramakant Chaudhary, who is the main character in the story."}
+{"id": "sata_85", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "E", "G"], "pred": "Based on the provided context, the correct options are:\n\nA, D, G\n\nLucrezia wants Callimaco to be her lover forever because:\n\n* She slept with him (A)\n* She fell in love with him (D)\n* She gives thought to the duplicity of her husband, her mother,"}
+{"id": "sata_631", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["B", "D", "E"], "pred": "D, E"}
+{"id": "sata_746", "dataset": "SATA-BENCH", "type": "multi_choice", "answer": ["A", "D"], "pred": "A, C, D"}
