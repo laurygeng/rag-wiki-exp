@@ -1,0 +1,15 @@
+# Sensitive keys
+env.sh
+
+# Large vector DBs & HF caches
+chroma_db/
+hf_cache/
+
+# Large raw corpus files (teammates can regenerate via prepare_data.py)
+data/*_corpus.jsonl
+
+# Python & Jupyter artifacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
