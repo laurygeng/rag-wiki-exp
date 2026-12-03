@@ -6,16 +6,18 @@ from tqdm import tqdm
 from datasets import load_dataset
 from sentence_transformers import SentenceTransformer
 
-os.makedirs("chroma_db", exist_ok=True)
-MODELS_DIR = os.environ["EXISTING_MODELS_DIR"]
 
-# Load existing local bge-large-en-v1.5 in read-only mode
-print("Loading local embedding model (BAAI/bge-large-en-v1.5)...")
+import torch
+
+MODELS_DIR = os.environ.get("EXISTING_MODELS_DIR", os.path.expanduser("~/.cache/huggingface"))
+device = "mps" if torch.backends.mps.is_available() else "cpu"
+
+print(f"Loading local embedding model (BAAI/bge-large-en-v1.5) on {device}...")
 embed_model = SentenceTransformer(
     "BAAI/bge-large-en-v1.5",
-    device="cuda",
+    device=device,
     cache_folder=MODELS_DIR,
-    local_files_only=True
+    local_files_only=True,  # 刚才已经下载好了，现在可以直接设 True 离线读取
 )
 
 def chunk_text(text, chunk_words=350, overlap_words=50):
