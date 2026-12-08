@@ -1,5 +1,6 @@
 import os
 import re
+import argparse
 import string
 import json
 from collections import Counter, defaultdict
@@ -10,10 +11,22 @@ from transformers import AutoTokenizer, AutoModelForCausalLM
 # ==========================================
 # 运行配置开关（按需开启）
 # ==========================================
-INPUT_RETRIEVAL_PATH = "results/multihop_100_v2_retrieval.jsonl"
+# 可选命令行参数：不传任何参数时，输入、输出文件名与行为都和原来完全一致。
+# 例：python run_multihop_gen.py --retrieval-path results/multihop_100_v2_rerank_top5.jsonl --tag v2_rerank_top5 --skip-closed
+_parser = argparse.ArgumentParser(description="MultiHop-RAG generation + EM/F1")
+_parser.add_argument("--retrieval-path", default="results/multihop_100_v2_retrieval.jsonl",
+                     help="检索结果 jsonl（v2 或 rerank 的输出）")
+_parser.add_argument("--tag", default="v2",
+                     help="RAG 输出文件名里的标记：outputs/<model>_multihop_<tag>_rag.jsonl")
+_parser.add_argument("--skip-closed", action="store_true",
+                     help="跳过 closed-book（已有结果时不必重跑，也避免覆盖）")
+_args = _parser.parse_args()
+
+INPUT_RETRIEVAL_PATH = _args.retrieval_path
+RAG_TAG = _args.tag
 OUTPUT_DIR = "outputs"
 
-RUN_LLAMA_CLOSED = True     # Llama-3 裸考 (Closed-book)
+RUN_LLAMA_CLOSED = not _args.skip_closed     # Llama-3 裸考 (Closed-book)
 RUN_LLAMA_RAG = True        # Llama-3 + 混合检索 (V2 RAG)
 RUN_GEMINI_CLOSED = False   # Gemini 裸考（需要 GEMINI_API_KEY）
 RUN_GEMINI_RAG = False      # Gemini + 混合检索（可选对比）
@@ -153,7 +166,7 @@ if RUN_LLAMA_CLOSED or RUN_LLAMA_RAG:
     if RUN_LLAMA_CLOSED:
         llama_modes.append(("llama3_multihop_closed", False))
     if RUN_LLAMA_RAG:
-        llama_modes.append(("llama3_multihop_v2_rag", True))
+        llama_modes.append((f"llama3_multihop_{RAG_TAG}_rag", True))
 
     for mode, use_rag in llama_modes:
         out_file = os.path.join(OUTPUT_DIR, f"{mode}.jsonl")
@@ -184,7 +197,7 @@ if RUN_GEMINI_CLOSED or RUN_GEMINI_RAG:
     if RUN_GEMINI_CLOSED:
         gemini_modes.append(("gemini_multihop_closed", False))
     if RUN_GEMINI_RAG:
-        gemini_modes.append(("gemini_multihop_v2_rag", True))
+        gemini_modes.append((f"gemini_multihop_{RAG_TAG}_rag", True))
 
     for mode, use_rag in gemini_modes:
         out_file = os.path.join(OUTPUT_DIR, f"{mode}.jsonl")
