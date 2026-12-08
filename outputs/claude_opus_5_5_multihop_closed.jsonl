@@ -1,0 +1,100 @@
+{"id": "multihop_1282", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Sam Bankman-Fried"], "pred": "**Sam Bankman-Fried**"}
+{"id": "multihop_1269", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db", "multihop_supp_db"], "answer": ["Manchester United"], "pred": "Manchester United"}
+{"id": "multihop_1929", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Sam Bankman-Fried"], "pred": "Sam Bankman-Fried"}
+{"id": "multihop_1521", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Apple"], "pred": "Apple"}
+{"id": "multihop_1702", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Amazon"], "pred": "Amazon"}
+{"id": "multihop_829", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Meta"], "pred": "**Meta**"}
+{"id": "multihop_1790", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Sam Bankman-Fried"], "pred": "Sam Bankman-Fried"}
+{"id": "multihop_32", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Sam Altman"], "pred": "Sam Altman"}
+{"id": "multihop_2217", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Manchester United"], "pred": "**Manchester United**"}
+{"id": "multihop_2315", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Flexport"], "pred": "**Flexport**"}
+{"id": "multihop_387", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Google"], "pred": "Google"}
+{"id": "multihop_2219", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Google"], "pred": "Google"}
+{"id": "multihop_1728", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Sam Bankman-Fried"], "pred": "**Sam Bankman-Fried**"}
+{"id": "multihop_2403", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["ChatGPT"], "pred": "ChatGPT"}
+{"id": "multihop_885", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Sam Bankman-Fried"], "pred": "**Sam Bankman-Fried**"}
+{"id": "multihop_2456", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Sam Bankman-Fried"], "pred": "Sam Bankman-Fried"}
+{"id": "multihop_2095", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Travis Kelce"], "pred": "Travis Kelce"}
+{"id": "multihop_1121", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Google"], "pred": "Google"}
+{"id": "multihop_382", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Sam Altman"], "pred": "**Sam Altman**"}
+{"id": "multihop_979", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["All Blacks"], "pred": "**New Zealand (the All Blacks)**"}
+{"id": "multihop_1427", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Google"], "pred": "Google"}
+{"id": "multihop_529", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Taylor Swift"], "pred": "Taylor Swift"}
+{"id": "multihop_1471", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Roblox"], "pred": "Roblox"}
+{"id": "multihop_4", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Caesars Sportsbook"], "pred": "**Fanatics Sportsbook**"}
+{"id": "multihop_2316", "dataset": "MultiHop-RAG", "sub_type": "inference_query", "used_dbs": ["multihop_db"], "answer": ["Diablo 4"], "pred": "**Diablo 4**"}
+{"id": "multihop_2179", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "Insufficient information."}
+{"id": "multihop_806", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "Insufficient information."}
+{"id": "multihop_1524", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_2321", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_507", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "No"}
+{"id": "multihop_1546", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_320", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_1916", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "**No.** The Elite Series 2 \"Core\" is a cheaper version that drops accessories rather than adding features. I can't confirm what the specific MacBook Pro article said about prices."}
+{"id": "multihop_905", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_1949", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_1867", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "No"}
+{"id": "multihop_566", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "No"}
+{"id": "multihop_434", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_1125", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "No"}
+{"id": "multihop_452", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_1651", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_2378", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "Yes"}
+{"id": "multihop_1624", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "No"}
+{"id": "multihop_3", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_1844", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "No"}
+{"id": "multihop_965", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "Yes"}
+{"id": "multihop_1485", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_59", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Insufficient information."}
+{"id": "multihop_338", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "No"}
+{"id": "multihop_1083", "dataset": "MultiHop-RAG", "sub_type": "comparison_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_2329", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Insufficient information."}
+{"id": "multihop_2030", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "No, the focus shifted from Inter Miami (club) to Argentina (national team)."}
+{"id": "multihop_603", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "Yes"}
+{"id": "multihop_1136", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "**No.** Seven wins and only one defeat would be a strong record, not a \"worse\" one."}
+{"id": "multihop_1028", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["Consistent"], "pred": "Consistent"}
+{"id": "multihop_299", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "No."}
+{"id": "multihop_1564", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_96", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_2498", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_1043", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "No"}
+{"id": "multihop_1010", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "No"}
+{"id": "multihop_34", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "No"}
+{"id": "multihop_333", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_276", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["Consistent"], "pred": "**Consistent**"}
+{"id": "multihop_1040", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "**No.** The coverage shifted from Google's exclusive default-search arrangement with Apple to anticompetitive concerns."}
+{"id": "multihop_315", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["No"], "pred": "No"}
+{"id": "multihop_161", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_1542", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["Consistent"], "pred": "**Consistent.**"}
+{"id": "multihop_2306", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "No"}
+{"id": "multihop_1086", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "**Yes**"}
+{"id": "multihop_1291", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_2171", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "**Yes**"}
+{"id": "multihop_985", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["no"], "pred": "No"}
+{"id": "multihop_2441", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_634", "dataset": "MultiHop-RAG", "sub_type": "temporal_query", "used_dbs": ["multihop_db"], "answer": ["Yes"], "pred": "Yes"}
+{"id": "multihop_1240", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "Insufficient information."}
+{"id": "multihop_943", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "Insufficient information."}
+{"id": "multihop_208", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "Visa"}
+{"id": "multihop_955", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "**AT&T**"}
+{"id": "multihop_2465", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "Insufficient information."}
+{"id": "multihop_300", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "Insufficient information."}
+{"id": "multihop_350", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "**\":\"** (the colon in \"Dua Lipa: At Your Service\")"}
+{"id": "multihop_2108", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "Insufficient information."}
+{"id": "multihop_267", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "Insufficient information."}
+{"id": "multihop_2325", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "Insufficient information."}
+{"id": "multihop_491", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "Panasonic"}
+{"id": "multihop_496", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "**O** (Oracle)"}
+{"id": "multihop_2057", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "Insufficient information."}
+{"id": "multihop_2386", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "Insufficient information."}
+{"id": "multihop_642", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "Insufficient information."}
+{"id": "multihop_1066", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "Insufficient information."}
+{"id": "multihop_2313", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "Insufficient information."}
+{"id": "multihop_1768", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "**None.** Michelle Gass never became CEO of a coffee-and-doughnut company like Dunkin'. She worked at Starbucks *before* Kohl's. After Kohl's she became CEO of Levi Strauss & Co."}
+{"id": "multihop_818", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "Insufficient information."}
+{"id": "multihop_2354", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "Insufficient information."}
+{"id": "multihop_741", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "Insufficient information."}
+{"id": "multihop_1245", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "**F** (Femke Halsema). I can't verify the bike-sharing or business-concerns details from the articles you mention."}
+{"id": "multihop_1592", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "**S** (Satya Nadella)"}
+{"id": "multihop_1484", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "Insufficient information."}
+{"id": "multihop_1843", "dataset": "MultiHop-RAG", "sub_type": "null_query", "used_dbs": ["multihop_db"], "answer": ["Insufficient information."], "pred": "Insufficient information."}
