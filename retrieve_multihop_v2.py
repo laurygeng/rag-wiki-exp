@@ -1,6 +1,7 @@
 import os
 import re
 import math
+import argparse
 import json
 import random
 from collections import defaultdict, Counter
@@ -328,7 +329,86 @@ def select_with_doc_cap(candidates, top_k=TOP_K_FINAL, max_per_doc=MAX_CHUNKS_PE
     return selected
 
 
+def parse_title_from_header(text: str) -> str:
+    m = re.search(r"Title: (.*?) \| Source:", text.split("\n", 1)[0])
+    return m.group(1) if m else ""
+
+
+def build_candidate_pool(
+    pool, final_chunks, q_vec, main_col, main_store, bm25_scores, max_bm25,
+    mentioned_sources, dense_k, bm25_k, pool_size,
+):
+    """可选导出：给下游 reranker 用的候选池（不参与、也不改变上面的 v2 Top-5 选择）。
+
+    候选 = v2 自己的候选池 + 更宽的稠密 Top-dense_k + 更宽的 BM25 Top-bm25_k，
+    全部用与 v2 相同的混合打分公式，按分数截断到 pool_size（v2 Top-5 一定保留）。
+    """
+    ext = {}
+    for key, c in pool.items():
+        d = dict(c)
+        d["key"] = key
+        ext[key] = d
+
+    res = main_col.query(
+        query_embeddings=[q_vec.tolist()],
+        n_results=dense_k,
+        include=["distances"],
+    )
+    wide_ids = res["ids"][0] if res and res.get("ids") else []
+    wide_dists = res["distances"][0] if res and res.get("distances") else []
+    sims = {cid: 1.0 - float(d) for cid, d in zip(wide_ids, wide_dists)}
+    stage_of = {cid: "pool_dense" for cid in sims}
+
+    bm25_ranked = [cid for cid, _ in sorted(bm25_scores.items(), key=lambda x: x[1], reverse=True)[:bm25_k]]
+    need_emb = [cid for cid in bm25_ranked if cid in main_store and cid not in sims and f"main:{cid}" not in ext]
+    emb_map = fetch_embeddings_map(main_col, need_emb)
+    for cid in need_emb:
+        if cid in emb_map:
+            sims[cid] = float(np.dot(q_vec, emb_map[cid]))
+            stage_of[cid] = "pool_bm25"
+
+    for cid, sim in sims.items():
+        key = f"main:{cid}"
+        if key in ext or cid not in main_store:
+            continue
+        meta = main_store[cid]
+        bm25_norm = bm25_scores.get(cid, 0.0) / max_bm25
+        boost = SOURCE_BOOST if meta["source"] in mentioned_sources else 0.0
+        header = f"[DB: multihop_db | Title: {meta['title']} | Source: {meta['source']} | Date: {meta['published_at']}]\n"
+        ext[key] = {
+            "key": key,
+            "chunk_id": cid,
+            "doc_idx": meta["doc_idx"],
+            "db_source": "multihop_db",
+            "retrieval_stage": stage_of[cid],
+            "score": float(0.70 * sim + 0.30 * bm25_norm + boost),
+            "text": header + meta["text"],
+        }
+
+    final_keys = [
+        ("main:" if c["db_source"] == "multihop_db" else "supp:") + c["chunk_id"] for c in final_chunks
+    ]
+    ranked = sorted(ext.values(), key=lambda x: x["score"], reverse=True)
+    kept = ranked[:pool_size]
+    kept_keys = {c["key"] for c in kept}
+    kept.extend(ext[k] for k in final_keys if k not in kept_keys)
+    for c in kept:
+        c["title"] = parse_title_from_header(c["text"])
+        c["in_v2_top5"] = c["key"] in final_keys
+    return kept, final_keys
+
+
 def main():
+    parser = argparse.ArgumentParser(description="MultiHop-RAG v2 hybrid retrieval")
+    parser.add_argument(
+        "--save-pool", default=None, metavar="PATH",
+        help="可选：额外把每题的候选池写到该 jsonl（供 rerank_multihop.py 使用）。不加此参数时行为与输出完全不变。",
+    )
+    parser.add_argument("--pool-dense-k", type=int, default=50, help="候选池里稠密检索的宽度")
+    parser.add_argument("--pool-bm25-k", type=int, default=50, help="候选池里 BM25 的宽度")
+    parser.add_argument("--pool-size", type=int, default=50, help="每题候选池保留的候选数")
+    args = parser.parse_args()
+
     os.makedirs("results", exist_ok=True)
     models_dir = os.environ.get("EXISTING_MODELS_DIR", os.path.expanduser("~/.cache/huggingface"))
     device = get_device()
@@ -357,6 +437,8 @@ def main():
 
     db_usage_stats = defaultdict(int)
     stage_stats = defaultdict(int)
+
+    pool_f = open(args.save_pool, "w", encoding="utf-8") if args.save_pool else None
 
     with open(OUTPUT_PATH, "w", encoding="utf-8") as out_f:
         for item in tqdm(samples, desc="Hybrid (Dense + BM25 + 1-Hop + Source) Retrieval"):
@@ -509,6 +591,28 @@ def main():
                 "retrieved": final_chunks,
             }
             out_f.write(json.dumps(record, ensure_ascii=False) + "\n")
+
+            if pool_f is not None:
+                candidates, final_keys = build_candidate_pool(
+                    pool, final_chunks, q_vec, main_col, main_store, bm25_scores, max_bm25,
+                    mentioned_sources, args.pool_dense_k, args.pool_bm25_k, args.pool_size,
+                )
+                pool_record = {
+                    "id": item["id"],
+                    "dataset": item.get("dataset", "MultiHop-RAG"),
+                    "type": item.get("type", "multihop"),
+                    "sub_type": item.get("sub_type", ""),
+                    "question": q,
+                    "answer": item["answer"],
+                    "mentioned_sources": sorted(mentioned_sources),
+                    "v2_top5_keys": final_keys,
+                    "candidates": candidates,
+                }
+                pool_f.write(json.dumps(pool_record, ensure_ascii=False) + "\n")
+
+    if pool_f is not None:
+        pool_f.close()
+        print(f"Saved candidate pool to {args.save_pool}")
 
     print(f"\nDone! Saved to {OUTPUT_PATH}")
     print("Database usage breakdown across 100 samples:")
