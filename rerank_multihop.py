@@ -169,12 +169,16 @@ def select(ranked, args):
 
 def default_tag(args):
     if args.mode == "topk":
-        return f"rerank_top{args.k}"
-    if args.mode == "threshold":
-        return f"rerank_thr{args.threshold:g}"
-    if args.mode == "minp":
-        return f"rerank_minp{args.min_p_alpha:g}_thr{args.threshold:g}"
-    return f"rerank_topp{args.top_p:g}_t{args.temperature:g}_thr{args.threshold:g}"
+        tag = f"rerank_top{args.k}"
+    elif args.mode == "threshold":
+        tag = f"rerank_thr{args.threshold:g}"
+    elif args.mode == "minp":
+        tag = f"rerank_minp{args.min_p_alpha:g}_thr{args.threshold:g}"
+    else:
+        tag = f"rerank_topp{args.top_p:g}_t{args.temperature:g}_thr{args.threshold:g}"
+    if args.max_per_doc != 2:  # 2 is the v2 default; other caps get their own file name
+        tag += f"_cap{args.max_per_doc}"
+    return tag
 
 
 def main():
